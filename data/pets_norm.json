@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "data/pets_raw.json (normalized)",
-  "updatetime": "2026-11-14",
-  "count": 665,
+  "updatetime": "2026-12-27",
+  "count": 685,
   "fields": [
     "pet_id",
     "name",
@@ -588,7 +588,7 @@
       "name": "喵喵",
       "handbook_no": "002",
       "stage": 1,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "草"
       ],
@@ -706,11 +706,133 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3001/image.png"
     },
     {
+      "pet_id": 3891,
+      "name": "喵喵",
+      "handbook_no": "002",
+      "stage": 1,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "草"
+      ],
+      "season": null,
+      "feature": {
+        "name": "氧循环",
+        "desc": "使用草系技能后，回复10%生命。",
+        "skill_id": 200076,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200076.png"
+      },
+      "description": "喜欢新鲜的可可果，喜欢小洛克们的零食，更喜欢的是与朋友分享这一切。好东西要和大家一起分享，这是喵喵与朋友们相处的独家秘诀！",
+      "skills": [7020360, 7020640, 7030440, 7020390, 7030200, 7020780, 7030220, 7030460, 7030320, 7030480, 7030230, 7030260, 7030180, 7030280, 7030300, 7030210, 7020910, 7030170, 7040260, 7050230, 7060200, 7080200, 7090160, 7100150, 7110250, 7120190, 7130180, 7140140, 7150300, 7160200, 7170250, 7180160, 7070170, 7190280, 7120200, 7120070, 7120210, 7120120, 7120230, 7120140, 7060230, 7060220, 7021100, 7020540, 7030290, 7020840, 7020730, 7021160, 7020760, 7030520, 7140090, 7030650],
+      "profile": {
+        "attributes": {
+          "hp": 65,
+          "magic_attack": 66,
+          "magic_defense": 91,
+          "physical_attack": 66,
+          "physical_defense": 49,
+          "speed": 33,
+          "sum": 370
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "光"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "翼"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "翼"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "光"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3891/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3891/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3891/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3891/image.png"
+    },
+    {
       "pet_id": 3025,
       "name": "喵呜",
       "handbook_no": "003",
       "stage": 2,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "草"
       ],
@@ -828,11 +950,133 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3025/image.png"
     },
     {
+      "pet_id": 3892,
+      "name": "喵呜",
+      "handbook_no": "003",
+      "stage": 2,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "草"
+      ],
+      "season": null,
+      "feature": {
+        "name": "氧循环",
+        "desc": "使用草系技能后，回复10%生命。",
+        "skill_id": 200076,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200076.png"
+      },
+      "description": "性格变得有些调皮，喜欢对朋友进行小小的恶作剧。不过头上的大耳朵和白白的帽子总会出卖它的位置，让大家早早发现喵呜的计划——或许这是朋友间的小默契？",
+      "skills": [7020360, 7020640, 7030440, 7020390, 7030200, 7020780, 7030220, 7030460, 7030320, 7030480, 7030230, 7030260, 7030180, 7030280, 7030300, 7030210, 7020910, 7030170, 7040260, 7050230, 7060200, 7080200, 7090160, 7100150, 7110250, 7120190, 7130180, 7140140, 7150300, 7160200, 7170250, 7180160, 7070170, 7190280, 7120200, 7120070, 7120210, 7120120, 7120230, 7120140, 7060230, 7060220, 7021100, 7020540, 7030290, 7020840, 7020730, 7021160, 7020760, 7030520, 7140090, 7030650],
+      "profile": {
+        "attributes": {
+          "hp": 86,
+          "magic_attack": 87,
+          "magic_defense": 121,
+          "physical_attack": 87,
+          "physical_defense": 65,
+          "speed": 44,
+          "sum": 490
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "光"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "翼"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "翼"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "光"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3892/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3892/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3892/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3892/image.png"
+    },
+    {
       "pet_id": 3007,
       "name": "魔力猫",
       "handbook_no": "004",
       "stage": 3,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "草"
       ],
@@ -950,11 +1194,133 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3007/image.png"
     },
     {
+      "pet_id": 3893,
+      "name": "魔力猫",
+      "handbook_no": "004",
+      "stage": 3,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "草"
+      ],
+      "season": null,
+      "feature": {
+        "name": "氧循环",
+        "desc": "使用草系技能后，回复10%生命。",
+        "skill_id": 200076,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200076.png"
+      },
+      "description": "草元素的精灵能听到树林间的低语，最清楚可可果成熟的时间。晴朗的午后无所事事时，带上朋友们去果树下睡个午觉。被落下的果实从美梦中唤醒后，就能与朋友分享最甜美的可可果了。",
+      "skills": [7020360, 7020640, 7030440, 7020390, 7030200, 7020780, 7030220, 7030460, 7030320, 7030480, 7030230, 7030260, 7030180, 7030280, 7030300, 7030210, 7020910, 7030170, 7040260, 7050230, 7060200, 7080200, 7090160, 7100150, 7110250, 7120190, 7130180, 7140140, 7150300, 7160200, 7170250, 7180160, 7070170, 7190280, 7120200, 7120070, 7120210, 7120120, 7120230, 7120140, 7060230, 7060220, 7021100, 7020540, 7030290, 7020840, 7020730, 7021160, 7020760, 7030520, 7140090, 7030650],
+      "profile": {
+        "attributes": {
+          "hp": 108,
+          "magic_attack": 109,
+          "magic_defense": 151,
+          "physical_attack": 109,
+          "physical_defense": 81,
+          "speed": 55,
+          "sum": 613
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "光"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "翼"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "翼"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "光"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3893/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3893/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3893/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3893/image.png"
+    },
+    {
       "pet_id": 5003,
       "name": "叶冕魔力猫",
       "handbook_no": "004",
       "stage": 4,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "草"
       ],
@@ -1076,7 +1442,7 @@
       "name": "武斗酷猫",
       "handbook_no": "004",
       "stage": 4,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "草"
       ],
@@ -1194,11 +1560,255 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5061/image.png"
     },
     {
+      "pet_id": 5078,
+      "name": "叶冕魔力猫",
+      "handbook_no": "004",
+      "stage": 4,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "草"
+      ],
+      "season": null,
+      "feature": {
+        "name": "深层氧循环",
+        "desc": "使用草系技能后，回复15%生命。",
+        "skill_id": 280002,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/280002.png"
+      },
+      "description": "“每天尽情地吃可可果，和喜欢的小洛克一起冒险，是很开心的生活。”",
+      "skills": [7020360, 7020640, 7030440, 7020390, 7030200, 7020780, 7030220, 7030460, 7030320, 7030480, 7030230, 7030260, 7030180, 7030280, 7030300, 7030210, 7020910, 7030170, 7040260, 7050230, 7060200, 7080200, 7090160, 7100150, 7110250, 7120190, 7130180, 7140140, 7150300, 7160200, 7170250, 7180160, 7070170, 7190280, 7120200, 7120070, 7120210, 7120120, 7120230, 7120140, 7060230, 7060220, 7021100, 7020540, 7030290, 7020840, 7020730, 7021160, 7020760, 7030520, 7140090, 7030650],
+      "profile": {
+        "attributes": {
+          "hp": 108,
+          "magic_attack": 127,
+          "magic_defense": 151,
+          "physical_attack": 127,
+          "physical_defense": 81,
+          "speed": 55,
+          "sum": 649
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "光"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "翼"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "翼"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "光"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5078/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5078/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5078/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5078/image.png"
+    },
+    {
+      "pet_id": 5081,
+      "name": "武斗酷猫",
+      "handbook_no": "004",
+      "stage": 4,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "草"
+      ],
+      "season": null,
+      "feature": {
+        "name": "草木苏醒时",
+        "desc": "每回复1能量，物攻和魔攻永久+20%，攻击后重置。",
+        "skill_id": 280031,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/280031.png"
+      },
+      "description": "叶脉——可有一个开端？\n枝桠——是否不断新生？\n一切关于生命的力量不断疯长，草的精灵以另一种身份与洛克重逢。",
+      "skills": [7020360, 7020640, 7030440, 7020390, 7030200, 7020780, 7030220, 7030460, 7030320, 7030480, 7030230, 7030260, 7030180, 7030280, 7030300, 7030210, 7020910, 7030170, 7040260, 7050230, 7060200, 7080200, 7090160, 7100150, 7110250, 7120190, 7130180, 7140140, 7150300, 7160200, 7170250, 7180160, 7070170, 7190280, 7120200, 7120070, 7120210, 7120120, 7120230, 7120140, 7060230, 7060220, 7021100, 7020540, 7030290, 7020840, 7020730, 7021160, 7020760, 7030520, 7140090, 7030650],
+      "profile": {
+        "attributes": {
+          "hp": 126,
+          "magic_attack": 57,
+          "magic_defense": 80,
+          "physical_attack": 134,
+          "physical_defense": 110,
+          "speed": 135,
+          "sum": 642
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "光"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "翼"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "翼"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "光"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5081/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5081/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5081/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5081/image.png"
+    },
+    {
       "pet_id": 3003,
       "name": "火花",
       "handbook_no": "005",
       "stage": 1,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "火"
       ],
@@ -1300,11 +1910,117 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3003/image.png"
     },
     {
+      "pet_id": 3897,
+      "name": "火花",
+      "handbook_no": "005",
+      "stage": 1,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "火"
+      ],
+      "season": null,
+      "feature": {
+        "name": "助燃",
+        "desc": "使用火系技能后，获得双攻+20%。",
+        "skill_id": 200146,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200146.png"
+      },
+      "description": "头顶的帽子是由魔法构成的，不会被轻易烧坏，是火花最喜欢的小礼物。帽子压制了头顶炙热的火苗，于是能够与更多伙伴一同玩耍，不用担心冒失烫伤他人。",
+      "skills": [7020370, 7040170, 7020620, 7040390, 7020780, 7040200, 7021100, 7040440, 7040220, 7040320, 7040270, 7040180, 7040250, 7020910, 7030430, 7040370, 7050330, 7060230, 7080120, 7090250, 7100150, 7110300, 7120200, 7130260, 7140230, 7150190, 7160240, 7170220, 7180080, 7070010, 7190360, 7150210, 7150060, 7150110, 7150120, 7180270, 7180120, 7180170, 7100160, 7020930, 7020520, 7020680, 7020860, 7020760, 7180350],
+      "profile": {
+        "attributes": {
+          "hp": 70,
+          "magic_attack": 37,
+          "magic_defense": 43,
+          "physical_attack": 84,
+          "physical_defense": 56,
+          "speed": 78,
+          "sum": 368
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "萌"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3897/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3897/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3897/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3897/image.png"
+    },
+    {
       "pet_id": 3032,
       "name": "焰火",
       "handbook_no": "006",
       "stage": 2,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "火"
       ],
@@ -1406,11 +2122,117 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3032/image.png"
     },
     {
+      "pet_id": 3898,
+      "name": "焰火",
+      "handbook_no": "006",
+      "stage": 2,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "火"
+      ],
+      "season": null,
+      "feature": {
+        "name": "助燃",
+        "desc": "使用火系技能后，获得双攻+20%。",
+        "skill_id": 200146,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200146.png"
+      },
+      "description": "成长后拥有了翅膀，也拥有了更强的力量。剧烈的高温被限制在体内，于是能够张开翅膀守护身边的精灵，也能张开双臂给朋友温暖的拥抱。",
+      "skills": [7020370, 7040170, 7020620, 7040390, 7020780, 7040200, 7021100, 7040440, 7040220, 7040320, 7040270, 7040180, 7040250, 7020910, 7030430, 7040370, 7050330, 7060230, 7080120, 7090250, 7100150, 7110300, 7120200, 7130260, 7140230, 7150190, 7160240, 7170220, 7180080, 7070010, 7190360, 7150210, 7150060, 7150110, 7150120, 7180270, 7180120, 7180170, 7100160, 7020930, 7020520, 7020680, 7020860, 7020760, 7180350],
+      "profile": {
+        "attributes": {
+          "hp": 93,
+          "magic_attack": 49,
+          "magic_defense": 58,
+          "physical_attack": 111,
+          "physical_defense": 75,
+          "speed": 104,
+          "sum": 490
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "萌"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3898/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3898/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3898/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3898/image.png"
+    },
+    {
       "pet_id": 3006,
       "name": "火神",
       "handbook_no": "007",
       "stage": 3,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "火"
       ],
@@ -1512,11 +2334,117 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3006/image.png"
     },
     {
+      "pet_id": 3899,
+      "name": "火神",
+      "handbook_no": "007",
+      "stage": 3,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "火"
+      ],
+      "season": null,
+      "feature": {
+        "name": "助燃",
+        "desc": "使用火系技能后，获得双攻+20%。",
+        "skill_id": 200146,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200146.png"
+      },
+      "description": "火元素的精灵能喷吐出炽烈的火焰，熊熊燃烧的烈火非常猛烈。然而守护所需的不仅仅是强大的力量，更需要克制的意志。在面对朋友时，便会小心地收敛火焰，化作永不熄灭的温暖陪伴。",
+      "skills": [7020370, 7040170, 7020620, 7040390, 7020780, 7040200, 7021100, 7040440, 7040220, 7040320, 7040270, 7040180, 7040250, 7020910, 7030430, 7040370, 7050330, 7060230, 7080120, 7090250, 7100150, 7110300, 7120200, 7130260, 7140230, 7150190, 7160240, 7170220, 7180080, 7070010, 7190360, 7150210, 7150060, 7150110, 7150120, 7180270, 7180120, 7180170, 7100160, 7020930, 7020520, 7020680, 7020860, 7020760, 7180350],
+      "profile": {
+        "attributes": {
+          "hp": 117,
+          "magic_attack": 61,
+          "magic_defense": 72,
+          "physical_attack": 139,
+          "physical_defense": 94,
+          "speed": 130,
+          "sum": 613
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "萌"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3899/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3899/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3899/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3899/image.png"
+    },
+    {
       "pet_id": 5017,
       "name": "烈火战神",
       "handbook_no": "007",
       "stage": 4,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "火"
       ],
@@ -1618,11 +2546,117 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5017/image.png"
     },
     {
+      "pet_id": 5080,
+      "name": "烈火战神",
+      "handbook_no": "007",
+      "stage": 4,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "火"
+      ],
+      "season": null,
+      "feature": {
+        "name": "爆燃",
+        "desc": "使用火系技能后，获得双攻永久+30%。",
+        "skill_id": 280003,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/280003.png"
+      },
+      "description": "“在磨练中成长，在烈火中重生，用意志在战斗，用生命在燃烧，永远的火神。”",
+      "skills": [7020370, 7040170, 7020620, 7040390, 7020780, 7040200, 7021100, 7040440, 7040220, 7040320, 7040270, 7040180, 7040250, 7020910, 7030430, 7040370, 7050330, 7060230, 7080120, 7090250, 7100150, 7110300, 7120200, 7130260, 7140230, 7150190, 7160240, 7170220, 7180080, 7070010, 7190360, 7150210, 7150060, 7150110, 7150120, 7180270, 7180120, 7180170, 7100160, 7020930, 7020520, 7020680, 7020860, 7020760, 7180350],
+      "profile": {
+        "attributes": {
+          "hp": 117,
+          "magic_attack": 84,
+          "magic_defense": 72,
+          "physical_attack": 175,
+          "physical_defense": 94,
+          "speed": 130,
+          "sum": 672
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "萌"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5080/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5080/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5080/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5080/image.png"
+    },
+    {
       "pet_id": 3002,
       "name": "水蓝蓝",
       "handbook_no": "008",
       "stage": 1,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水"
       ],
@@ -1708,11 +2742,101 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3002/image.png"
     },
     {
+      "pet_id": 3894,
+      "name": "水蓝蓝",
+      "handbook_no": "008",
+      "stage": 1,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "水"
+      ],
+      "season": null,
+      "feature": {
+        "name": "浸润",
+        "desc": "使用水系技能后，全技能能耗-1。",
+        "skill_id": 200107,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200107.png"
+      },
+      "description": "头上顶着朋友赠送的小帽子，魔法编织的布匹不怎么吸水，包裹着小脑袋，触感柔软舒适。帽子遮挡下雨雪和风沙，于是水蓝蓝能够望向更远的地方，望见更美的风景。",
+      "skills": [7020780, 7020880, 7050160, 7050180, 7020630, 7050270, 7050190, 7050400, 7050260, 7050390, 7050250, 7050420, 7050210, 7020790, 7030330, 7040300, 7050170, 7060200, 7080400, 7090350, 7100150, 7110280, 7120200, 7130220, 7140100, 7150310, 7160230, 7170260, 7180210, 7070110, 7190400, 7090290, 7090240, 7090330, 7090200, 7090210, 7190260, 7020550, 7020450, 7020840, 7021110, 7050300, 7021120, 7021130, 7050220],
+      "profile": {
+        "attributes": {
+          "hp": 75,
+          "magic_attack": 76,
+          "magic_defense": 79,
+          "physical_attack": 35,
+          "physical_defense": 56,
+          "speed": 51,
+          "sum": 372
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3894/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3894/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3894/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3894/image.png"
+    },
+    {
       "pet_id": 3033,
       "name": "波波拉",
       "handbook_no": "009",
       "stage": 2,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水"
       ],
@@ -1798,11 +2922,101 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3033/image.png"
     },
     {
+      "pet_id": 3895,
+      "name": "波波拉",
+      "handbook_no": "009",
+      "stage": 2,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "水"
+      ],
+      "season": null,
+      "feature": {
+        "name": "浸润",
+        "desc": "使用水系技能后，全技能能耗-1。",
+        "skill_id": 200107,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200107.png"
+      },
+      "description": "周身的水元素环不断凝结出新的水珠，波波拉会将它们聚在一起，赠予朋友。脱离水环之后，水珠们仿佛被甩出一般飞溅。一场小小的打水仗就此开始，直到连魔法编织的帽子都湿透才会结束。",
+      "skills": [7020780, 7020880, 7050160, 7050180, 7020630, 7050270, 7050190, 7050400, 7050260, 7050390, 7050250, 7050420, 7050210, 7020790, 7030330, 7040300, 7050170, 7060200, 7080400, 7090350, 7100150, 7110280, 7120200, 7130220, 7140100, 7150310, 7160230, 7170260, 7180210, 7070110, 7190400, 7090290, 7090240, 7090330, 7090200, 7090210, 7190260, 7020550, 7020450, 7020840, 7021110, 7050300, 7021120, 7021130, 7050220],
+      "profile": {
+        "attributes": {
+          "hp": 100,
+          "magic_attack": 102,
+          "magic_defense": 106,
+          "physical_attack": 46,
+          "physical_defense": 75,
+          "speed": 68,
+          "sum": 497
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3895/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3895/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3895/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3895/image.png"
+    },
+    {
       "pet_id": 3005,
       "name": "水灵",
       "handbook_no": "010",
       "stage": 3,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水"
       ],
@@ -1888,11 +3102,101 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3005/image.png"
     },
     {
+      "pet_id": 3896,
+      "name": "水灵",
+      "handbook_no": "010",
+      "stage": 3,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "水"
+      ],
+      "season": null,
+      "feature": {
+        "name": "浸润",
+        "desc": "使用水系技能后，全技能能耗-1。",
+        "skill_id": 200107,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200107.png"
+      },
+      "description": "水元素的精灵能望见水中倒映的世界，天地间的水面都是她的眼睛。山间的湖泊，丛林的溪流，港湾的海浪，水灵知道最美的风景在哪里，于是等待着朋友们的归来，迫不及待想要与其分享。",
+      "skills": [7020780, 7020880, 7050160, 7050180, 7020630, 7050270, 7050190, 7050400, 7050260, 7050390, 7050250, 7050420, 7050210, 7020790, 7030330, 7040300, 7050170, 7060200, 7080400, 7090350, 7100150, 7110280, 7120200, 7130220, 7140100, 7150310, 7160230, 7170260, 7180210, 7070110, 7190400, 7090290, 7090240, 7090330, 7090200, 7090210, 7190260, 7020550, 7020450, 7020840, 7021110, 7050300, 7021120, 7021130, 7050220],
+      "profile": {
+        "attributes": {
+          "hp": 125,
+          "magic_attack": 127,
+          "magic_defense": 132,
+          "physical_attack": 58,
+          "physical_defense": 94,
+          "speed": 85,
+          "sum": 621
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3896/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3896/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3896/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3896/image.png"
+    },
+    {
       "pet_id": 5010,
       "name": "圣水守护",
       "handbook_no": "010",
       "stage": 4,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水"
       ],
@@ -1976,6 +3280,96 @@
       "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5010/small.png",
       "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5010/icon.png",
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5010/image.png"
+    },
+    {
+      "pet_id": 5079,
+      "name": "圣水守护",
+      "handbook_no": "010",
+      "stage": 4,
+      "form": "陪伴阿布的样子",
+      "elements": [
+        "水"
+      ],
+      "season": null,
+      "feature": {
+        "name": "浪潮",
+        "desc": "使用水系技能后，全技能能耗-2。",
+        "skill_id": 280001,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/280001.png"
+      },
+      "description": "“无论是云中落下的一滴水，还是湖面中微风吹起的一道涟漪，都有她的身影。”",
+      "skills": [7020780, 7020880, 7050160, 7050180, 7020630, 7050270, 7050190, 7050400, 7050260, 7050390, 7050250, 7050420, 7050210, 7020790, 7030330, 7040300, 7050170, 7060200, 7080400, 7090350, 7100150, 7110280, 7120200, 7130220, 7140100, 7150310, 7160230, 7170260, 7180210, 7070110, 7190400, 7090290, 7090240, 7090330, 7090200, 7090210, 7190260, 7020550, 7020450, 7020840, 7021110, 7050300, 7021120, 7021130, 7050220],
+      "profile": {
+        "attributes": {
+          "hp": 125,
+          "magic_attack": 141,
+          "magic_defense": 145,
+          "physical_attack": 67,
+          "physical_defense": 104,
+          "speed": 85,
+          "sum": 667
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5079/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5079/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5079/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5079/image.png"
     },
     {
       "pet_id": 3012,
@@ -23713,7 +25107,7 @@
       "name": "风铃鲨",
       "handbook_no": "108",
       "stage": 1,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水",
         "翼"
@@ -23832,11 +25226,134 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3115/image.png"
     },
     {
+      "pet_id": 3909,
+      "name": "风铃鲨",
+      "handbook_no": "108",
+      "stage": 1,
+      "form": "冲浪的样子",
+      "elements": [
+        "水",
+        "翼"
+      ],
+      "season": null,
+      "feature": {
+        "name": "水翼推进",
+        "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1。",
+        "skill_id": 200110,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200110.png"
+      },
+      "description": "轻飘飘的精灵，可以在浅水区见到它们。身体的薄膜中有一层空腔，能够利用浮力浮在水面上。初学游泳的小洛克们都离不开它，是学习游泳时保障安全的好伙伴。",
+      "skills": [7020630, 7050160, 7050350, 7150270, 7150220, 7050240, 7020920, 7020840, 7150080, 7050250, 7050190, 7050410, 7050210, 7020910, 7030170, 7040360, 7050170, 7060200, 7080120, 7090250, 7100150, 7110310, 7120200, 7130270, 7140240, 7150210, 7160230, 7170220, 7180260, 7070110, 7190380, 7021090, 7020450, 7090290, 7090140, 7090320, 7130280, 7130210, 7021070, 7020470, 7150130, 7020690, 7020780, 7050390, 7020800],
+      "profile": {
+        "attributes": {
+          "hp": 54,
+          "magic_attack": 59,
+          "magic_defense": 63,
+          "physical_attack": 59,
+          "physical_defense": 63,
+          "speed": 75,
+          "sum": 373
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "武"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 4,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "武"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3909/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3909/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3909/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3909/image.png"
+    },
+    {
       "pet_id": 3116,
       "name": "蓝蝶鲨",
       "handbook_no": "109",
       "stage": 2,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水",
         "翼"
@@ -23955,11 +25472,134 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3116/image.png"
     },
     {
+      "pet_id": 3910,
+      "name": "蓝蝶鲨",
+      "handbook_no": "109",
+      "stage": 2,
+      "form": "冲浪的样子",
+      "elements": [
+        "水",
+        "翼"
+      ],
+      "season": null,
+      "feature": {
+        "name": "水翼推进",
+        "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1。",
+        "skill_id": 200110,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200110.png"
+      },
+      "description": "身体的两侧伸出了双翼，白色的边缘有些粗糙，摩擦力很大，便于学习游泳的小洛克们抓住。常在深水区与潜水区间巡逻，若是见到任何呛水的生物，会尽职尽责地赶赴现场，提供帮助。",
+      "skills": [7020630, 7050160, 7050350, 7150270, 7150220, 7050240, 7020920, 7020840, 7150080, 7050250, 7050190, 7050410, 7050210, 7020910, 7030170, 7040360, 7050170, 7060200, 7080120, 7090250, 7100150, 7110310, 7120200, 7130270, 7140240, 7150210, 7160230, 7170220, 7180260, 7070110, 7190380, 7021090, 7020450, 7090290, 7090140, 7090320, 7130280, 7130210, 7021070, 7020470, 7150130, 7020690, 7020780, 7050390, 7020800],
+      "profile": {
+        "attributes": {
+          "hp": 72,
+          "magic_attack": 78,
+          "magic_defense": 84,
+          "physical_attack": 78,
+          "physical_defense": 84,
+          "speed": 100,
+          "sum": 496
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "武"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 4,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "武"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3910/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3910/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3910/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3910/image.png"
+    },
+    {
       "pet_id": 3117,
       "name": "彩蝶鲨",
       "handbook_no": "110",
       "stage": 3,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水",
         "翼"
@@ -24078,11 +25718,134 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3117/image.png"
     },
     {
+      "pet_id": 3911,
+      "name": "彩蝶鲨",
+      "handbook_no": "110",
+      "stage": 3,
+      "form": "冲浪的样子",
+      "elements": [
+        "水",
+        "翼"
+      ],
+      "season": null,
+      "feature": {
+        "name": "水翼推进",
+        "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1。",
+        "skill_id": 200110,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200110.png"
+      },
+      "description": "张开的双翼非常轻盈，能够借助水流与风力的推力。它们会在水与天的交界处，如同冲浪一般前行。富有挑战精神的小洛克们，快快站在彩蝶鲨背上学习冲浪，但一定要记得——安全第一！",
+      "skills": [7020630, 7050160, 7050350, 7150270, 7150220, 7050240, 7020920, 7020840, 7150080, 7050250, 7050190, 7050410, 7050210, 7020910, 7030170, 7040360, 7050170, 7060200, 7080120, 7090250, 7100150, 7110310, 7120200, 7130270, 7140240, 7150210, 7160230, 7170220, 7180260, 7070110, 7190380, 7021090, 7020450, 7090290, 7090140, 7090320, 7130280, 7130210, 7021070, 7020470, 7150130, 7020690, 7020780, 7050390, 7020800],
+      "profile": {
+        "attributes": {
+          "hp": 90,
+          "magic_attack": 98,
+          "magic_defense": 105,
+          "physical_attack": 98,
+          "physical_defense": 105,
+          "speed": 125,
+          "sum": 621
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "武"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 4,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "武"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3911/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3911/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3911/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3911/image.png"
+    },
+    {
       "pet_id": 5011,
       "name": "神谕鲨",
       "handbook_no": "110",
       "stage": 4,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "水",
         "翼"
@@ -24199,6 +25962,129 @@
       "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5011/small.png",
       "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5011/icon.png",
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5011/image.png"
+    },
+    {
+      "pet_id": 5076,
+      "name": "神谕鲨",
+      "handbook_no": "110",
+      "stage": 4,
+      "form": "冲浪的样子",
+      "elements": [
+        "水",
+        "翼"
+      ],
+      "season": null,
+      "feature": {
+        "name": "水翼飞升",
+        "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1，且能耗为0的技能威力+30%。",
+        "skill_id": 280005,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/280005.png"
+      },
+      "description": "暴雨时，它将雨水储藏在身体中；干旱降至，它在半空挥舞翼膜，水分升空化作雾墙，再聚成雨云。“这一路上，跌跌撞撞，有时快乐，有时候感伤，可是它依然坚强，哪怕真的没有尽头，它都愿意继续前行。”",
+      "skills": [7020630, 7050160, 7050350, 7150270, 7150220, 7050240, 7020920, 7020840, 7150080, 7050250, 7050190, 7050410, 7050210, 7020910, 7030170, 7040360, 7050170, 7060200, 7080120, 7090250, 7100150, 7110310, 7120200, 7130270, 7140240, 7150210, 7160230, 7170220, 7180260, 7070110, 7190380, 7021090, 7020450, 7090290, 7090140, 7090320, 7130280, 7130210, 7021070, 7020470, 7150130, 7020690, 7020780, 7050390, 7020800],
+      "profile": {
+        "attributes": {
+          "hp": 90,
+          "magic_attack": 98,
+          "magic_defense": 105,
+          "physical_attack": 98,
+          "physical_defense": 105,
+          "speed": 125,
+          "sum": 621
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "武"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "电"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 4,
+                "name": "电"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "武"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5076/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5076/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5076/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/5076/image.png"
     },
     {
       "pet_id": 3170,
@@ -69298,7 +71184,7 @@
       "name": "点点",
       "handbook_no": "410",
       "stage": 1,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "萌"
       ],
@@ -69388,11 +71274,105 @@
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3757/image.png"
     },
     {
+      "pet_id": 3907,
+      "name": "点点",
+      "handbook_no": "410",
+      "stage": 1,
+      "form": "泡沫的样子",
+      "elements": [
+        "萌"
+      ],
+      "season": null,
+      "feature": {
+        "name": "迎宾",
+        "desc": "自己或其他精灵离场时，更换入场的精灵获得萌化。",
+        "skill_id": 200304,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200304.png"
+      },
+      "description": "如果谈到玩水的话，那必须在清澈的水中！点点在毛发中涂满小泡泡，乘着浮力轻松地漂在水上，认真清除水池中的污渍。下水游泳前，一定要注意水质，保护健康哦！",
+      "skills": [7160230, 7160170, 7160190, 7160210, 7020780, 7160160, 7020630, 7160360, 7160180, 7160290, 7020900, 7160270, 7160370, 7020640, 7030220, 7040260, 7050230, 7060200, 7080200, 7090160, 7100150, 7110250, 7120200, 7130180, 7140140, 7150300, 7160240, 7170250, 7180160, 7070010, 7190210, 7120070, 7120210, 7120120, 7120140, 7060160, 7060140, 7060240, 7021100, 7020760, 7020730, 7020800, 7020710, 7020860, 7160340, 7160350, 7160380, 7160430],
+      "profile": {
+        "attributes": {
+          "hp": 105,
+          "magic_attack": 100,
+          "magic_defense": 93,
+          "physical_attack": 52,
+          "physical_defense": 55,
+          "speed": 80,
+          "sum": 485
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "龙"
+              },
+              {
+                "multiplier": 2,
+                "name": "武"
+              },
+              {
+                "multiplier": 2,
+                "name": "恶"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "恶"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "武"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3907/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3907/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3907/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3907/image.png"
+    },
+    {
       "pet_id": 3758,
       "name": "珀尔鼬",
       "handbook_no": "411",
       "stage": 2,
-      "form": "",
+      "form": "本来的样子",
       "elements": [
         "萌"
       ],
@@ -69480,6 +71460,100 @@
       "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3758/small.png",
       "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3758/icon.png",
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3758/image.png"
+    },
+    {
+      "pet_id": 3908,
+      "name": "珀尔鼬",
+      "handbook_no": "411",
+      "stage": 2,
+      "form": "泡沫的样子",
+      "elements": [
+        "萌"
+      ],
+      "season": null,
+      "feature": {
+        "name": "迎宾",
+        "desc": "自己或其他精灵离场时，更换入场的精灵获得萌化。",
+        "skill_id": 200304,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200304.png"
+      },
+      "description": "肩膀和前臂的毛发中存储着清洁泡泡，在见到水中的污渍时它们释放出来。随着泡泡自动汇聚，脏东西们随之聚在一起，珀尔鼬便将它们一网打尽。良好的水质需要大家一起维护，人人有责！",
+      "skills": [7160230, 7160170, 7160190, 7160210, 7020780, 7160160, 7020630, 7160360, 7160180, 7160290, 7020900, 7160270, 7160370, 7020640, 7030220, 7040260, 7050230, 7060200, 7080200, 7090160, 7100150, 7110250, 7120200, 7130180, 7140140, 7150300, 7160240, 7170250, 7180160, 7070010, 7190210, 7120070, 7120210, 7120120, 7120140, 7060160, 7060140, 7060240, 7021100, 7020760, 7020730, 7020800, 7020710, 7020860, 7160340, 7160350, 7160380, 7160430],
+      "profile": {
+        "attributes": {
+          "hp": 131,
+          "magic_attack": 124,
+          "magic_defense": 117,
+          "physical_attack": 65,
+          "physical_defense": 69,
+          "speed": 100,
+          "sum": 606
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "龙"
+              },
+              {
+                "multiplier": 2,
+                "name": "武"
+              },
+              {
+                "multiplier": 2,
+                "name": "恶"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "恶"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "武"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3908/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3908/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3908/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3908/image.png"
     },
     {
       "pet_id": 3616,
@@ -79929,8 +82003,8 @@
           "magic_defense": 80,
           "physical_attack": 105,
           "physical_defense": 122,
-          "speed": 100,
-          "sum": 578
+          "speed": 90,
+          "sum": 568
         },
         "type_effectiveness": {
           "attack": {
@@ -80512,6 +82586,145 @@
       "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3824/small.png",
       "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3824/icon.png",
       "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3824/image.png"
+    },
+    {
+      "pet_id": 3831,
+      "name": "涟漪白发路路",
+      "handbook_no": "497",
+      "stage": 1,
+      "form": "",
+      "elements": [
+        "草",
+        "水"
+      ],
+      "season": null,
+      "feature": {
+        "name": "救生员",
+        "desc": "回合结束时，若场上的己方精灵处于水系环境且生命低于50%，自己立即替换该精灵。",
+        "skill_id": 200373,
+        "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200373.png"
+      },
+      "description": "热衷于观察游泳的洛克们，渐渐开始模仿他们。洛克戴着泳镜，它便捡来洛克遗落的泳镜戴上。洛克抱着泳圈，它便给自己和蛋抱来泳圈套上。白发路路在水中扑腾久了，毛发中的芳香气息混进了水池，随着水波与涟漪扩散开来。",
+      "skills": [7030160, 7050160, 7020780, 7020360, 7030410, 7050510, 7050320, 7020870, 7050260, 7050580, 7030420, 7030560, 7030660, 7030440, 7030230, 7020640, 7030330, 7040360, 7050230, 7060230, 7080400, 7090160, 7100150, 7110310, 7120120, 7130220, 7140140, 7150300, 7160200, 7170250, 7180160, 7070170, 7190360, 7020850, 7020510, 7020970, 7020920, 7020430, 7030340, 7030450, 7030190, 7030430, 7050360, 7050350, 7050480, 7050180, 7110010, 7110380, 7110340],
+      "profile": {
+        "attributes": {
+          "hp": 100,
+          "magic_attack": 116,
+          "magic_defense": 131,
+          "physical_attack": 108,
+          "physical_defense": 109,
+          "speed": 105,
+          "sum": 669
+        },
+        "type_effectiveness": {
+          "attack": {
+            "strong": [
+              {
+                "multiplier": 2,
+                "name": "火"
+              },
+              {
+                "multiplier": 2,
+                "name": "水"
+              },
+              {
+                "multiplier": 2,
+                "name": "光"
+              },
+              {
+                "multiplier": 2,
+                "name": "地"
+              },
+              {
+                "multiplier": 2,
+                "name": "机械"
+              }
+            ],
+            "weak": [
+              {
+                "multiplier": 0.5,
+                "name": "草"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "火"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "冰"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "龙"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "毒"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "虫"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "翼"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ],
+            "resist": []
+          },
+          "defense": {
+            "strong": [],
+            "weak": [
+              {
+                "multiplier": 2,
+                "name": "草"
+              },
+              {
+                "multiplier": 2,
+                "name": "冰"
+              },
+              {
+                "multiplier": 2,
+                "name": "毒"
+              },
+              {
+                "multiplier": 2,
+                "name": "虫"
+              },
+              {
+                "multiplier": 2,
+                "name": "翼"
+              }
+            ],
+            "resist": [
+              {
+                "multiplier": 0.5,
+                "name": "水"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "光"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "地"
+              },
+              {
+                "multiplier": 0.5,
+                "name": "机械"
+              }
+            ]
+          }
+        }
+      },
+      "official_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3831/icon.png",
+      "official_small_icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3831/small.png",
+      "icon_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3831/icon.png",
+      "image_url": "https://game.gtimg.cn/images/rocom/rocodata/jingling/3831/image.png"
     }
   ]
 }

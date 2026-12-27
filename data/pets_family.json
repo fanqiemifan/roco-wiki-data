@@ -1,35 +1,35 @@
 {
   "version": 2,
   "source": "data/pets_family_raw.json (family extracted)",
-  "updatetime": "2026-11-14",
+  "updatetime": "2026-12-27",
   "stats": {
-    "families": 205,
-    "chains": 274,
-    "multi_form_families": 37,
-    "pets_with_family": 665,
+    "families": 206,
+    "chains": 280,
+    "multi_form_families": 42,
+    "pets_with_family": 685,
     "backfilled": 0,
     "pets_without_family": 0,
-    "pets_total": 665,
+    "pets_total": 685,
     "family_conflicts": 0,
-    "final_forms": 274,
+    "final_forms": 280,
     "chains_multi_final": 0
   },
   "families": [
     {
       "family_id": 1,
       "name": "水蓝蓝进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 1,
       "chains": [
         {
           "family_id": 1,
-          "name": "水蓝蓝进化链",
-          "form": null,
+          "name": "水蓝蓝进化链（本来的样子）",
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3002,
               "name": "水蓝蓝",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -47,7 +47,7 @@
             {
               "pet_id": 3033,
               "name": "波波拉",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3002,
@@ -65,7 +65,7 @@
             {
               "pet_id": 3005,
               "name": "水灵",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3033,
@@ -83,7 +83,7 @@
             {
               "pet_id": 5010,
               "name": "圣水守护",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 4,
               "previous_pet_id": 3005,
@@ -102,13 +102,95 @@
           "final_pet_ids": [
             3005
           ]
+        },
+        {
+          "family_id": 396,
+          "name": "水蓝蓝进化链（陪伴阿布的样子）",
+          "form": "陪伴阿布的样子",
+          "members": [
+            {
+              "pet_id": 3894,
+              "name": "水蓝蓝",
+              "form": "陪伴阿布的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "使用水系技能后，全技能能耗-1。",
+                "name": "浸润",
+                "skill_id": 200107
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3894/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3895,
+              "name": "波波拉",
+              "form": "陪伴阿布的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3894,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "水蓝蓝升级到16级后进化为波波拉。",
+              "feature": {
+                "desc": "使用水系技能后，全技能能耗-1。",
+                "name": "浸润",
+                "skill_id": 200107
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3895/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3896,
+              "name": "水灵",
+              "form": "陪伴阿布的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3895,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "波波拉升级到36级后进化为水灵。",
+              "feature": {
+                "desc": "使用水系技能后，全技能能耗-1。",
+                "name": "浸润",
+                "skill_id": 200107
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3896/icon.png",
+              "is_final": true
+            },
+            {
+              "pet_id": 5079,
+              "name": "圣水守护",
+              "form": "陪伴阿布的样子",
+              "stage": 3,
+              "display_order": 4,
+              "previous_pet_id": 3896,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "水灵首领化后成为圣水守护。",
+              "feature": {
+                "desc": "使用水系技能后，全技能能耗-2。",
+                "name": "浪潮",
+                "skill_id": 280001
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5079/icon.png",
+              "is_final": false
+            }
+          ],
+          "final_pet_ids": [
+            3896
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3002,
           "name": "水蓝蓝",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -126,7 +208,7 @@
         {
           "pet_id": 3033,
           "name": "波波拉",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3002,
@@ -144,7 +226,7 @@
         {
           "pet_id": 3005,
           "name": "水灵",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3033,
@@ -162,7 +244,7 @@
         {
           "pet_id": 5010,
           "name": "圣水守护",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 4,
           "previous_pet_id": 3005,
@@ -182,18 +264,18 @@
     {
       "family_id": 2,
       "name": "火花进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 2,
       "chains": [
         {
           "family_id": 2,
-          "name": "火花进化链",
-          "form": null,
+          "name": "火花进化链（本来的样子）",
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3003,
               "name": "火花",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -211,7 +293,7 @@
             {
               "pet_id": 3032,
               "name": "焰火",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3003,
@@ -229,7 +311,7 @@
             {
               "pet_id": 3006,
               "name": "火神",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3032,
@@ -247,7 +329,7 @@
             {
               "pet_id": 5017,
               "name": "烈火战神",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 4,
               "previous_pet_id": 3006,
@@ -266,13 +348,95 @@
           "final_pet_ids": [
             3006
           ]
+        },
+        {
+          "family_id": 397,
+          "name": "火花进化链（陪伴阿布的样子）",
+          "form": "陪伴阿布的样子",
+          "members": [
+            {
+              "pet_id": 3897,
+              "name": "火花",
+              "form": "陪伴阿布的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "使用火系技能后，获得双攻+20%。",
+                "name": "助燃",
+                "skill_id": 200146
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3897/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3898,
+              "name": "焰火",
+              "form": "陪伴阿布的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3897,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "火花升级到16级后进化为焰火。",
+              "feature": {
+                "desc": "使用火系技能后，获得双攻+20%。",
+                "name": "助燃",
+                "skill_id": 200146
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3898/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3899,
+              "name": "火神",
+              "form": "陪伴阿布的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3898,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "焰火升级到36级后进化为火神。",
+              "feature": {
+                "desc": "使用火系技能后，获得双攻+20%。",
+                "name": "助燃",
+                "skill_id": 200146
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3899/icon.png",
+              "is_final": true
+            },
+            {
+              "pet_id": 5080,
+              "name": "烈火战神",
+              "form": "陪伴阿布的样子",
+              "stage": 3,
+              "display_order": 4,
+              "previous_pet_id": 3899,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "火神首领化后成为烈火战神。",
+              "feature": {
+                "desc": "使用火系技能后，获得双攻永久+30%。",
+                "name": "爆燃",
+                "skill_id": 280003
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5080/icon.png",
+              "is_final": false
+            }
+          ],
+          "final_pet_ids": [
+            3899
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3003,
           "name": "火花",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -290,7 +454,7 @@
         {
           "pet_id": 3032,
           "name": "焰火",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3003,
@@ -308,7 +472,7 @@
         {
           "pet_id": 3006,
           "name": "火神",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3032,
@@ -326,7 +490,7 @@
         {
           "pet_id": 5017,
           "name": "烈火战神",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 4,
           "previous_pet_id": 3006,
@@ -546,18 +710,18 @@
     {
       "family_id": 4,
       "name": "喵喵进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 4,
       "chains": [
         {
           "family_id": 4,
-          "name": "喵喵进化链",
-          "form": null,
+          "name": "喵喵进化链（本来的样子）",
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3001,
               "name": "喵喵",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -575,7 +739,7 @@
             {
               "pet_id": 3025,
               "name": "喵呜",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3001,
@@ -593,7 +757,7 @@
             {
               "pet_id": 3007,
               "name": "魔力猫",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3025,
@@ -611,7 +775,7 @@
             {
               "pet_id": 5003,
               "name": "叶冕魔力猫",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 4,
               "previous_pet_id": 3007,
@@ -629,7 +793,7 @@
             {
               "pet_id": 5061,
               "name": "武斗酷猫",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 5,
               "previous_pet_id": 3007,
@@ -648,13 +812,113 @@
           "final_pet_ids": [
             3007
           ]
+        },
+        {
+          "family_id": 395,
+          "name": "喵喵进化链（陪伴阿布的样子）",
+          "form": "陪伴阿布的样子",
+          "members": [
+            {
+              "pet_id": 3891,
+              "name": "喵喵",
+              "form": "陪伴阿布的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "使用草系技能后，回复10%生命。",
+                "name": "氧循环",
+                "skill_id": 200076
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3891/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3892,
+              "name": "喵呜",
+              "form": "陪伴阿布的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3891,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "喵喵升级到16级后进化为喵呜。",
+              "feature": {
+                "desc": "使用草系技能后，回复10%生命。",
+                "name": "氧循环",
+                "skill_id": 200076
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3892/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3893,
+              "name": "魔力猫",
+              "form": "陪伴阿布的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3892,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "喵呜升级到32级后进化为魔力猫。",
+              "feature": {
+                "desc": "使用草系技能后，回复10%生命。",
+                "name": "氧循环",
+                "skill_id": 200076
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3893/icon.png",
+              "is_final": true
+            },
+            {
+              "pet_id": 5078,
+              "name": "叶冕魔力猫",
+              "form": "陪伴阿布的样子",
+              "stage": 3,
+              "display_order": 4,
+              "previous_pet_id": 3893,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "魔力猫首领化后成为叶冕魔力猫。",
+              "feature": {
+                "desc": "使用草系技能后，回复15%生命。",
+                "name": "深层氧循环",
+                "skill_id": 280002
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5078/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 5081,
+              "name": "武斗酷猫",
+              "form": "陪伴阿布的样子",
+              "stage": 3,
+              "display_order": 5,
+              "previous_pet_id": 3893,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "魔力猫首领化后成为武斗酷猫。",
+              "feature": {
+                "desc": "每回复1能量，物攻和魔攻永久+20%，攻击后重置。",
+                "name": "草木苏醒时",
+                "skill_id": 280031
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5081/icon.png",
+              "is_final": false
+            }
+          ],
+          "final_pet_ids": [
+            3893
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3001,
           "name": "喵喵",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -672,7 +936,7 @@
         {
           "pet_id": 3025,
           "name": "喵呜",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3001,
@@ -690,7 +954,7 @@
         {
           "pet_id": 3007,
           "name": "魔力猫",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3025,
@@ -708,7 +972,7 @@
         {
           "pet_id": 5003,
           "name": "叶冕魔力猫",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 4,
           "previous_pet_id": 3007,
@@ -726,7 +990,7 @@
         {
           "pet_id": 5061,
           "name": "武斗酷猫",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 5,
           "previous_pet_id": 3007,
@@ -6728,18 +6992,18 @@
     {
       "family_id": 47,
       "name": "风铃鲨进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 47,
       "chains": [
         {
           "family_id": 47,
           "name": "风铃鲨进化链",
-          "form": null,
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3115,
               "name": "风铃鲨",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -6757,7 +7021,7 @@
             {
               "pet_id": 3116,
               "name": "蓝蝶鲨",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3115,
@@ -6775,7 +7039,7 @@
             {
               "pet_id": 3117,
               "name": "彩蝶鲨",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3116,
@@ -6793,7 +7057,7 @@
             {
               "pet_id": 5011,
               "name": "神谕鲨",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 4,
               "previous_pet_id": 3117,
@@ -6812,13 +7076,95 @@
           "final_pet_ids": [
             3117
           ]
+        },
+        {
+          "family_id": 402,
+          "name": "彩蝶鲨进化链（冲浪的样子）",
+          "form": "冲浪的样子",
+          "members": [
+            {
+              "pet_id": 3909,
+              "name": "风铃鲨",
+              "form": "冲浪的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1。",
+                "name": "水翼推进",
+                "skill_id": 200110
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3909/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3910,
+              "name": "蓝蝶鲨",
+              "form": "冲浪的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3909,
+              "condition": "等级达到 20",
+              "condition_level": 20,
+              "evolution_description": "风铃鲨升级到20级后进化为蓝蝶鲨。",
+              "feature": {
+                "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1。",
+                "name": "水翼推进",
+                "skill_id": 200110
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3910/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3911,
+              "name": "彩蝶鲨",
+              "form": "冲浪的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3910,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "蓝蝶鲨升级到40级后进化为彩蝶鲨。",
+              "feature": {
+                "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1。",
+                "name": "水翼推进",
+                "skill_id": 200110
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3911/icon.png",
+              "is_final": true
+            },
+            {
+              "pet_id": 5076,
+              "name": "神谕鲨",
+              "form": "冲浪的样子",
+              "stage": 3,
+              "display_order": 4,
+              "previous_pet_id": 3911,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "彩蝶鲨首领化后成为神谕鲨。",
+              "feature": {
+                "desc": "己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1，且能耗为0的技能威力+30%。",
+                "name": "水翼飞升",
+                "skill_id": 280005
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5076/icon.png",
+              "is_final": false
+            }
+          ],
+          "final_pet_ids": [
+            3911
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3115,
           "name": "风铃鲨",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -6836,7 +7182,7 @@
         {
           "pet_id": 3116,
           "name": "蓝蝶鲨",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3115,
@@ -6854,7 +7200,7 @@
         {
           "pet_id": 3117,
           "name": "彩蝶鲨",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3116,
@@ -6872,7 +7218,7 @@
         {
           "pet_id": 5011,
           "name": "神谕鲨",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 4,
           "previous_pet_id": 3117,
@@ -24418,18 +24764,18 @@
     {
       "family_id": 318,
       "name": "点点进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 318,
       "chains": [
         {
           "family_id": 318,
           "name": "点点进化链",
-          "form": null,
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3757,
               "name": "点点",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -24447,7 +24793,7 @@
             {
               "pet_id": 3758,
               "name": "珀尔鼬",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3757,
@@ -24466,13 +24812,59 @@
           "final_pet_ids": [
             3758
           ]
+        },
+        {
+          "family_id": 401,
+          "name": "点点进化链（泡沫的样子）",
+          "form": "泡沫的样子",
+          "members": [
+            {
+              "pet_id": 3907,
+              "name": "点点",
+              "form": "泡沫的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "自己或其他精灵离场时，更换入场的精灵获得萌化。",
+                "name": "迎宾",
+                "skill_id": 200304
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3907/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3908,
+              "name": "珀尔鼬",
+              "form": "泡沫的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3907,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "点点升级到36级后进化为珀尔鼬。",
+              "feature": {
+                "desc": "自己或其他精灵离场时，更换入场的精灵获得萌化。",
+                "name": "迎宾",
+                "skill_id": 200304
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3908/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3908
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3757,
           "name": "点点",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -24490,7 +24882,7 @@
         {
           "pet_id": 3758,
           "name": "珀尔鼬",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3757,
@@ -27088,6 +27480,62 @@
           "is_final": true
         }
       ]
+    },
+    {
+      "family_id": 360,
+      "name": "涟漪白发路路进化链",
+      "multi_form": false,
+      "base_chain_id": 360,
+      "chains": [
+        {
+          "family_id": 360,
+          "name": "涟漪白发路路进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3831,
+              "name": "涟漪白发路路",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "回合结束时，若场上的己方精灵处于水系环境且生命低于50%，自己立即替换该精灵。",
+                "name": "救生员",
+                "skill_id": 200373
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3831/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3831
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3831,
+          "name": "涟漪白发路路",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "回合结束时，若场上的己方精灵处于水系环境且生命低于50%，自己立即替换该精灵。",
+            "name": "救生员",
+            "skill_id": 200373
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3831/icon.png",
+          "is_final": true
+        }
+      ]
     }
   ],
   "pet_family_map": {
@@ -27679,6 +28127,7 @@
     "3822": 356,
     "3823": 356,
     "3824": 356,
+    "3831": 360,
     "3870": 32,
     "3871": 32,
     "3872": 183,
@@ -27688,6 +28137,20 @@
     "3876": 184,
     "3877": 282,
     "3878": 282,
+    "3891": 4,
+    "3892": 4,
+    "3893": 4,
+    "3894": 1,
+    "3895": 1,
+    "3896": 1,
+    "3897": 2,
+    "3898": 2,
+    "3899": 2,
+    "3907": 318,
+    "3908": 318,
+    "3909": 47,
+    "3910": 47,
+    "3911": 47,
     "5001": 118,
     "5002": 28,
     "5003": 4,
@@ -27755,7 +28218,12 @@
     "5066": 168,
     "5067": 99,
     "5068": 63,
-    "5075": 32
+    "5075": 32,
+    "5076": 47,
+    "5078": 4,
+    "5079": 1,
+    "5080": 2,
+    "5081": 4
   },
   "pet_chain_map": {
     "3001": 4,
@@ -28346,6 +28814,7 @@
     "3822": 356,
     "3823": 356,
     "3824": 356,
+    "3831": 360,
     "3870": 385,
     "3871": 385,
     "3872": 386,
@@ -28355,6 +28824,20 @@
     "3876": 388,
     "3877": 389,
     "3878": 389,
+    "3891": 395,
+    "3892": 395,
+    "3893": 395,
+    "3894": 396,
+    "3895": 396,
+    "3896": 396,
+    "3897": 397,
+    "3898": 397,
+    "3899": 397,
+    "3907": 401,
+    "3908": 401,
+    "3909": 402,
+    "3910": 402,
+    "3911": 402,
     "5001": 118,
     "5002": 28,
     "5003": 4,
@@ -28422,7 +28905,12 @@
     "5066": 168,
     "5067": 99,
     "5068": 63,
-    "5075": 385
+    "5075": 385,
+    "5076": 402,
+    "5078": 395,
+    "5079": 396,
+    "5080": 397,
+    "5081": 395
   },
   "backfilled_family": {},
   "family_conflicts": {},
@@ -28696,11 +29184,17 @@
     3819,
     3821,
     3824,
+    3831,
     3871,
     3872,
     3874,
     3876,
-    3878
+    3878,
+    3893,
+    3896,
+    3899,
+    3908,
+    3911
   ],
   "no_family": []
 }
