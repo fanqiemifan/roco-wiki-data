@@ -1,17 +1,17 @@
 {
   "version": 2,
   "source": "data/pets_family_raw.json (family extracted)",
-  "updatetime": "2026-12-27",
+  "updatetime": "2027-01-01",
   "stats": {
-    "families": 206,
-    "chains": 280,
-    "multi_form_families": 42,
-    "pets_with_family": 685,
+    "families": 234,
+    "chains": 325,
+    "multi_form_families": 56,
+    "pets_with_family": 785,
     "backfilled": 0,
     "pets_without_family": 0,
-    "pets_total": 685,
+    "pets_total": 785,
     "family_conflicts": 0,
-    "final_forms": 280,
+    "final_forms": 324,
     "chains_multi_final": 0
   },
   "families": [
@@ -1010,18 +1010,18 @@
     {
       "family_id": 5,
       "name": "草头鸭进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 5,
       "chains": [
         {
           "family_id": 5,
           "name": "草头鸭进化链",
-          "form": null,
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3008,
               "name": "草头鸭",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -1029,7 +1029,7 @@
               "condition_level": null,
               "evolution_description": null,
               "feature": {
-                "desc": "天气为雨天，或处于其他水系环境中时，获得双攻+100%。",
+                "desc": "天气为雨天，或处于野外水系环境中时，获得双攻+100%。",
                 "name": "得寸进尺",
                 "skill_id": 200213
               },
@@ -1039,7 +1039,7 @@
             {
               "pet_id": 3067,
               "name": "卷毛鸭",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3008,
@@ -1047,7 +1047,7 @@
               "condition_level": 40,
               "evolution_description": "草头鸭升级到40级后进化为卷毛鸭。",
               "feature": {
-                "desc": "天气为雨天，或处于其他水系环境中时，获得双攻+100%。",
+                "desc": "天气为雨天，或处于野外水系环境中时，获得双攻+100%。",
                 "name": "得寸进尺",
                 "skill_id": 200213
               },
@@ -1058,13 +1058,59 @@
           "final_pet_ids": [
             3067
           ]
+        },
+        {
+          "family_id": 399,
+          "name": "卷毛鸭进化链（水草的样子）",
+          "form": "水草的样子",
+          "members": [
+            {
+              "pet_id": 3903,
+              "name": "草头鸭",
+              "form": "水草的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "天气为雨天，或处于野外水系环境中时，获得双攻+100%。",
+                "name": "得寸进尺",
+                "skill_id": 200213
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3903/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3904,
+              "name": "卷毛鸭",
+              "form": "水草的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3903,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "草头鸭升级到40级后进化为卷毛鸭。",
+              "feature": {
+                "desc": "天气为雨天，或处于野外水系环境中时，获得双攻+100%。",
+                "name": "得寸进尺",
+                "skill_id": 200213
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3904/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3904
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3008,
           "name": "草头鸭",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -1072,7 +1118,7 @@
           "condition_level": null,
           "evolution_description": null,
           "feature": {
-            "desc": "天气为雨天，或处于其他水系环境中时，获得双攻+100%。",
+            "desc": "天气为雨天，或处于野外水系环境中时，获得双攻+100%。",
             "name": "得寸进尺",
             "skill_id": 200213
           },
@@ -1082,7 +1128,7 @@
         {
           "pet_id": 3067,
           "name": "卷毛鸭",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3008,
@@ -1090,7 +1136,7 @@
           "condition_level": 40,
           "evolution_description": "草头鸭升级到40级后进化为卷毛鸭。",
           "feature": {
-            "desc": "天气为雨天，或处于其他水系环境中时，获得双攻+100%。",
+            "desc": "天气为雨天，或处于野外水系环境中时，获得双攻+100%。",
             "name": "得寸进尺",
             "skill_id": 200213
           },
@@ -2502,18 +2548,18 @@
     {
       "family_id": 14,
       "name": "绿草精灵进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 14,
       "chains": [
         {
           "family_id": 14,
           "name": "绿草精灵进化链",
-          "form": null,
+          "form": "现在的样子",
           "members": [
             {
               "pet_id": 3026,
               "name": "绿草精灵",
-              "form": null,
+              "form": "现在的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -2531,7 +2577,7 @@
             {
               "pet_id": 3035,
               "name": "魔草巫灵",
-              "form": null,
+              "form": "现在的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3026,
@@ -2550,13 +2596,59 @@
           "final_pet_ids": [
             3035
           ]
+        },
+        {
+          "family_id": 359,
+          "name": "绿草精灵进化链（幻鸩园丁的样子）",
+          "form": "幻鸩园丁的样子",
+          "members": [
+            {
+              "pet_id": 3829,
+              "name": "绿草精灵",
+              "form": "幻鸩园丁的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "离场后，更换入场的精灵以木桶状态登场。",
+                "name": "木桶戏法",
+                "skill_id": 200082
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3829/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3830,
+              "name": "魔草巫灵",
+              "form": "幻鸩园丁的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3829,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "绿草精灵升级到32级后进化为魔草巫灵。",
+              "feature": {
+                "desc": "离场后，更换入场的精灵以木桶状态登场。",
+                "name": "木桶戏法",
+                "skill_id": 200082
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3830/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3830
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3026,
           "name": "绿草精灵",
-          "form": null,
+          "form": "现在的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -2574,7 +2666,7 @@
         {
           "pet_id": 3035,
           "name": "魔草巫灵",
-          "form": null,
+          "form": "现在的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3026,
@@ -3928,18 +4020,18 @@
     {
       "family_id": 23,
       "name": "记忆石进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 23,
       "chains": [
         {
           "family_id": 23,
           "name": "记忆石进化链",
-          "form": null,
+          "form": "被记住的样子",
           "members": [
             {
               "pet_id": 3050,
               "name": "记忆石",
-              "form": null,
+              "form": "被记住的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -3958,13 +4050,41 @@
           "final_pet_ids": [
             3050
           ]
+        },
+        {
+          "family_id": 363,
+          "name": "记忆石进化链（被遗忘的样子）",
+          "form": "被遗忘的样子",
+          "members": [
+            {
+              "pet_id": 3836,
+              "name": "记忆石",
+              "form": "被遗忘的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "携带的无额外效果的攻击技能，威力+30%。",
+                "name": "不移",
+                "skill_id": 200099
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3836/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3836
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3050,
           "name": "记忆石",
-          "form": null,
+          "form": "被记住的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -8544,6 +8664,134 @@
       ]
     },
     {
+      "family_id": 53,
+      "name": "小螂进化链",
+      "multi_form": false,
+      "base_chain_id": 53,
+      "chains": [
+        {
+          "family_id": 53,
+          "name": "小螂进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3133,
+              "name": "小螂",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "进入战斗后能量上限变为5，能耗为1的技能使用次数+1。",
+                "name": "伏击",
+                "skill_id": 200352
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3133/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3134,
+              "name": "兵螂",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3133,
+              "condition": "等级达到 28",
+              "condition_level": 28,
+              "evolution_description": "小螂升级到28级后进化为兵螂。",
+              "feature": {
+                "desc": "进入战斗后能量上限变为5，能耗为1的技能使用次数+1。",
+                "name": "伏击",
+                "skill_id": 200352
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3134/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3135,
+              "name": "飞天刀螂",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3134,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "兵螂升级到40级后进化为飞天刀螂。",
+              "feature": {
+                "desc": "进入战斗后能量上限变为5，能耗为1的技能使用次数+1。",
+                "name": "伏击",
+                "skill_id": 200352
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3135/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3135
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3133,
+          "name": "小螂",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "进入战斗后能量上限变为5，能耗为1的技能使用次数+1。",
+            "name": "伏击",
+            "skill_id": 200352
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3133/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3134,
+          "name": "兵螂",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3133,
+          "condition": "等级达到 28",
+          "condition_level": 28,
+          "evolution_description": "小螂升级到28级后进化为兵螂。",
+          "feature": {
+            "desc": "进入战斗后能量上限变为5，能耗为1的技能使用次数+1。",
+            "name": "伏击",
+            "skill_id": 200352
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3134/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3135,
+          "name": "飞天刀螂",
+          "form": null,
+          "stage": 3,
+          "display_order": 3,
+          "previous_pet_id": 3134,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "兵螂升级到40级后进化为飞天刀螂。",
+          "feature": {
+            "desc": "进入战斗后能量上限变为5，能耗为1的技能使用次数+1。",
+            "name": "伏击",
+            "skill_id": 200352
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3135/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
       "family_id": 54,
       "name": "毛毛进化链",
       "multi_form": true,
@@ -10366,18 +10614,18 @@
     {
       "family_id": 67,
       "name": "矮脚爬爬进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 67,
       "chains": [
         {
           "family_id": 67,
           "name": "矮脚爬爬进化链",
-          "form": null,
+          "form": "现在的样子",
           "members": [
             {
               "pet_id": 3178,
               "name": "矮脚爬爬",
-              "form": null,
+              "form": "现在的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -10395,7 +10643,7 @@
             {
               "pet_id": 3179,
               "name": "恶魔红钻",
-              "form": null,
+              "form": "现在的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3178,
@@ -10409,10 +10657,92 @@
               },
               "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3179/icon.png",
               "is_final": true
+            },
+            {
+              "pet_id": 5074,
+              "name": "伊莎贝拉",
+              "form": "现在的样子",
+              "stage": 2,
+              "display_order": 3,
+              "previous_pet_id": 3179,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "恶魔红钻首领化后成为伊莎贝拉。",
+              "feature": {
+                "desc": "1号位技能替换为「虫群」；主动击败敌方后，己方队伍获得5次随机奉献。",
+                "name": "网布窥天",
+                "skill_id": 280046
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5074/icon.png",
+              "is_final": false
             }
           ],
           "final_pet_ids": [
             3179
+          ]
+        },
+        {
+          "family_id": 368,
+          "name": "矮脚爬爬进化链（毒花的样子）",
+          "form": "毒花的样子",
+          "members": [
+            {
+              "pet_id": 3843,
+              "name": "矮脚爬爬",
+              "form": "毒花的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "主动击败敌方后，己方队伍获得5次随机奉献。",
+                "name": "振奋虫心",
+                "skill_id": 200133
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3843/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3844,
+              "name": "恶魔红钻",
+              "form": "毒花的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3843,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "矮脚爬爬升级到36级后进化为恶魔红钻。",
+              "feature": {
+                "desc": "主动击败敌方后，己方队伍获得5次随机奉献。",
+                "name": "振奋虫心",
+                "skill_id": 200133
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3844/icon.png",
+              "is_final": true
+            },
+            {
+              "pet_id": 5077,
+              "name": "伊莎贝拉",
+              "form": "毒花的样子",
+              "stage": 2,
+              "display_order": 3,
+              "previous_pet_id": 3844,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "恶魔红钻首领化后成为伊莎贝拉。",
+              "feature": {
+                "desc": "1号位技能替换为「虫群」；主动击败敌方后，己方队伍获得5次随机奉献。",
+                "name": "网布窥天",
+                "skill_id": 280046
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5077/icon.png",
+              "is_final": false
+            }
+          ],
+          "final_pet_ids": [
+            3844
           ]
         }
       ],
@@ -10420,7 +10750,7 @@
         {
           "pet_id": 3178,
           "name": "矮脚爬爬",
-          "form": null,
+          "form": "现在的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -10438,7 +10768,7 @@
         {
           "pet_id": 3179,
           "name": "恶魔红钻",
-          "form": null,
+          "form": "现在的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3178,
@@ -10452,6 +10782,24 @@
           },
           "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3179/icon.png",
           "is_final": true
+        },
+        {
+          "pet_id": 5074,
+          "name": "伊莎贝拉",
+          "form": "现在的样子",
+          "stage": 2,
+          "display_order": 3,
+          "previous_pet_id": 3179,
+          "condition": "首领化",
+          "condition_level": null,
+          "evolution_description": "恶魔红钻首领化后成为伊莎贝拉。",
+          "feature": {
+            "desc": "1号位技能替换为「虫群」；主动击败敌方后，己方队伍获得5次随机奉献。",
+            "name": "网布窥天",
+            "skill_id": 280046
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5074/icon.png",
+          "is_final": false
         }
       ]
     },
@@ -11932,18 +12280,18 @@
     {
       "family_id": 83,
       "name": "海豹战士进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 83,
       "chains": [
         {
           "family_id": 83,
           "name": "海豹战士进化链",
-          "form": null,
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3215,
               "name": "海豹战士",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -11961,7 +12309,7 @@
             {
               "pet_id": 3216,
               "name": "海豹船长",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3215,
@@ -11980,13 +12328,59 @@
           "final_pet_ids": [
             3216
           ]
+        },
+        {
+          "family_id": 400,
+          "name": "海豹船长进化链（救生员的样子）",
+          "form": "救生员的样子",
+          "members": [
+            {
+              "pet_id": 3905,
+              "name": "海豹战士",
+              "form": "救生员的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "己方精灵每应对1次，自己入场时水系和武系技能威力+20%。",
+                "name": "身经百练",
+                "skill_id": 200178
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3905/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3906,
+              "name": "海豹船长",
+              "form": "救生员的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3905,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "海豹战士升级到40级后进化为海豹船长。",
+              "feature": {
+                "desc": "己方精灵每应对1次，自己入场时水系和武系技能威力+20%。",
+                "name": "身经百练",
+                "skill_id": 200178
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3906/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3906
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3215,
           "name": "海豹战士",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -12004,7 +12398,7 @@
         {
           "pet_id": 3216,
           "name": "海豹船长",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3215,
@@ -13786,18 +14180,18 @@
     {
       "family_id": 108,
       "name": "绿翼鸟进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 108,
       "chains": [
         {
           "family_id": 108,
           "name": "绿翼鸟进化链",
-          "form": null,
+          "form": "现在的样子",
           "members": [
             {
               "pet_id": 3276,
               "name": "绿翼鸟",
-              "form": null,
+              "form": "现在的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -13815,7 +14209,7 @@
             {
               "pet_id": 3277,
               "name": "魔翼鸟",
-              "form": null,
+              "form": "现在的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3276,
@@ -13833,7 +14227,7 @@
             {
               "pet_id": 3278,
               "name": "魔眷鸟",
-              "form": null,
+              "form": "现在的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3277,
@@ -13852,13 +14246,77 @@
           "final_pet_ids": [
             3278
           ]
+        },
+        {
+          "family_id": 376,
+          "name": "绿翼鸟进化链（反叛的样子）",
+          "form": "反叛的样子",
+          "members": [
+            {
+              "pet_id": 3856,
+              "name": "绿翼鸟",
+              "form": "反叛的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "自己每有1层萌化，获得连击数+3。",
+                "name": "自由飘",
+                "skill_id": 200183
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3856/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3857,
+              "name": "魔翼鸟",
+              "form": "反叛的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3856,
+              "condition": "等级达到 20",
+              "condition_level": 20,
+              "evolution_description": "绿翼鸟升级到20级后进化为魔翼鸟。",
+              "feature": {
+                "desc": "自己每有1层萌化，获得连击数+3。",
+                "name": "自由飘",
+                "skill_id": 200183
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3857/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3858,
+              "name": "魔眷鸟",
+              "form": "反叛的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3857,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "魔翼鸟升级到32级后进化为魔眷鸟。",
+              "feature": {
+                "desc": "自己每有1层萌化，获得连击数+3。",
+                "name": "自由飘",
+                "skill_id": 200183
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3858/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3858
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3276,
           "name": "绿翼鸟",
-          "form": null,
+          "form": "现在的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -13876,7 +14334,7 @@
         {
           "pet_id": 3277,
           "name": "魔翼鸟",
-          "form": null,
+          "form": "现在的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3276,
@@ -13894,7 +14352,7 @@
         {
           "pet_id": 3278,
           "name": "魔眷鸟",
-          "form": null,
+          "form": "现在的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3277,
@@ -15264,12 +15722,12 @@
         {
           "family_id": 125,
           "name": "乖乖鹄进化链（翠顶夫人分支）",
-          "form": "翠顶夫人分支",
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3344,
               "name": "乖乖鹄",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -15287,7 +15745,7 @@
             {
               "pet_id": 3345,
               "name": "蓝珠天鹅",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3344,
@@ -15305,7 +15763,7 @@
             {
               "pet_id": 3346,
               "name": "翠顶夫人",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3345,
@@ -15328,12 +15786,12 @@
         {
           "family_id": 233,
           "name": "乖乖鹄进化链（黑羽夫人分支）",
-          "form": "黑羽夫人分支",
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3344,
               "name": "乖乖鹄",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -15351,7 +15809,7 @@
             {
               "pet_id": 3345,
               "name": "蓝珠天鹅",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3344,
@@ -15388,13 +15846,77 @@
           "final_pet_ids": [
             3571
           ]
+        },
+        {
+          "family_id": 398,
+          "name": "翠顶夫人进化链（珠光的样子）",
+          "form": "珠光的样子",
+          "members": [
+            {
+              "pet_id": 3900,
+              "name": "乖乖鹄",
+              "form": "珠光的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "离场后，自己的增益和减益会被更换入场的精灵继承。",
+                "name": "洁癖",
+                "skill_id": 200126
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3900/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3901,
+              "name": "蓝珠天鹅",
+              "form": "珠光的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3900,
+              "condition": "等级达到 20",
+              "condition_level": 20,
+              "evolution_description": "乖乖鹄升级到20级后进化为蓝珠天鹅。",
+              "feature": {
+                "desc": "离场后，自己的增益和减益会被更换入场的精灵继承。",
+                "name": "洁癖",
+                "skill_id": 200126
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3901/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3902,
+              "name": "翠顶夫人",
+              "form": "珠光的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3901,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "蓝珠天鹅升级到40级后进化为翠顶夫人。",
+              "feature": {
+                "desc": "离场后，自己的增益和减益会被更换入场的精灵继承。",
+                "name": "洁癖",
+                "skill_id": 200126
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3902/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3902
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3344,
           "name": "乖乖鹄",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -15412,7 +15934,7 @@
         {
           "pet_id": 3345,
           "name": "蓝珠天鹅",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3344,
@@ -15430,7 +15952,7 @@
         {
           "pet_id": 3346,
           "name": "翠顶夫人",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3345,
@@ -16525,6 +17047,24 @@
               },
               "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3381/icon.png",
               "is_final": true
+            },
+            {
+              "pet_id": 5071,
+              "name": "领海至尊",
+              "form": null,
+              "stage": 1,
+              "display_order": 2,
+              "previous_pet_id": 3381,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "深蓝鲸首领化后成为领海至尊。",
+              "feature": {
+                "desc": "携带的技能受能耗变化效果的影响翻倍，首领化的当回合全技能能耗-3。",
+                "name": "鲸涛",
+                "skill_id": 280044
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5071/icon.png",
+              "is_final": false
             }
           ],
           "final_pet_ids": [
@@ -16550,6 +17090,24 @@
           },
           "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3381/icon.png",
           "is_final": true
+        },
+        {
+          "pet_id": 5071,
+          "name": "领海至尊",
+          "form": null,
+          "stage": 1,
+          "display_order": 2,
+          "previous_pet_id": 3381,
+          "condition": "首领化",
+          "condition_level": null,
+          "evolution_description": "深蓝鲸首领化后成为领海至尊。",
+          "feature": {
+            "desc": "携带的技能受能耗变化效果的影响翻倍，首领化的当回合全技能能耗-3。",
+            "name": "鲸涛",
+            "skill_id": 280044
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5071/icon.png",
+          "is_final": false
         }
       ]
     },
@@ -17288,18 +17846,18 @@
     {
       "family_id": 143,
       "name": "缇塔进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 143,
       "chains": [
         {
           "family_id": 143,
           "name": "缇塔进化链",
-          "form": null,
+          "form": "现在的样子",
           "members": [
             {
               "pet_id": 3406,
               "name": "缇塔",
-              "form": null,
+              "form": "现在的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -17317,7 +17875,7 @@
             {
               "pet_id": 3407,
               "name": "声波缇塔",
-              "form": null,
+              "form": "现在的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3406,
@@ -17331,10 +17889,74 @@
               },
               "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3407/icon.png",
               "is_final": true
+            },
+            {
+              "pet_id": 5072,
+              "name": "超导缇塔",
+              "form": "现在的样子",
+              "stage": 2,
+              "display_order": 3,
+              "previous_pet_id": 3407,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "声波缇塔首领化后成为超导缇塔。",
+              "feature": {
+                "desc": "1号和2号位技能获得传动1和威力+30，3号和4号位获得能耗-1。",
+                "name": "向心加速度",
+                "skill_id": 280045
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5072/icon.png",
+              "is_final": false
             }
           ],
           "final_pet_ids": [
             3407
+          ]
+        },
+        {
+          "family_id": 374,
+          "name": "缇塔进化链（星币VIII的样子）",
+          "form": "星币Ⅲ的样子",
+          "members": [
+            {
+              "pet_id": 3854,
+              "name": "缇塔",
+              "form": "星币Ⅲ的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "1号和2号位技能获得传动1和威力+30。",
+                "name": "向心力",
+                "skill_id": 200228
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3854/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3855,
+              "name": "声波缇塔",
+              "form": "星币Ⅷ的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3854,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "缇塔升级到40级后进化为声波缇塔。",
+              "feature": {
+                "desc": "1号和2号位技能获得传动1和威力+30。",
+                "name": "向心力",
+                "skill_id": 200228
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3855/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3855
           ]
         }
       ],
@@ -17342,7 +17964,7 @@
         {
           "pet_id": 3406,
           "name": "缇塔",
-          "form": null,
+          "form": "现在的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -17360,7 +17982,7 @@
         {
           "pet_id": 3407,
           "name": "声波缇塔",
-          "form": null,
+          "form": "现在的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3406,
@@ -17374,6 +17996,24 @@
           },
           "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3407/icon.png",
           "is_final": true
+        },
+        {
+          "pet_id": 5072,
+          "name": "超导缇塔",
+          "form": "现在的样子",
+          "stage": 2,
+          "display_order": 3,
+          "previous_pet_id": 3407,
+          "condition": "首领化",
+          "condition_level": null,
+          "evolution_description": "声波缇塔首领化后成为超导缇塔。",
+          "feature": {
+            "desc": "1号和2号位技能获得传动1和威力+30，3号和4号位获得能耗-1。",
+            "name": "向心加速度",
+            "skill_id": 280045
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5072/icon.png",
+          "is_final": false
         }
       ]
     },
@@ -19820,18 +20460,18 @@
     {
       "family_id": 194,
       "name": "松仔进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 194,
       "chains": [
         {
           "family_id": 194,
           "name": "松仔进化链",
-          "form": null,
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3594,
               "name": "松仔",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -19849,7 +20489,7 @@
             {
               "pet_id": 3595,
               "name": "松叶羊",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3594,
@@ -19867,7 +20507,7 @@
             {
               "pet_id": 3596,
               "name": "针叶巡林",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3595,
@@ -19886,13 +20526,77 @@
           "final_pet_ids": [
             3596
           ]
+        },
+        {
+          "family_id": 299,
+          "name": "松仔进化链（永生的样子）",
+          "form": "永生的样子",
+          "members": [
+            {
+              "pet_id": 3720,
+              "name": "松仔",
+              "form": "永生的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "应对成功后，下次行动先手+1。",
+                "name": "野性感官",
+                "skill_id": 200249
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3720/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3721,
+              "name": "松叶羊",
+              "form": "永生的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3720,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "松仔升级到16级后进化为松叶羊。",
+              "feature": {
+                "desc": "应对成功后，下次行动先手+1。",
+                "name": "野性感官",
+                "skill_id": 200249
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3721/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3722,
+              "name": "针叶巡林",
+              "form": "永生的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3721,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "松叶羊升级到36级后进化为针叶巡林。",
+              "feature": {
+                "desc": "应对成功后，下次行动先手+1。",
+                "name": "野性感官",
+                "skill_id": 200249
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3722/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3722
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3594,
           "name": "松仔",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -19910,7 +20614,7 @@
         {
           "pet_id": 3595,
           "name": "松叶羊",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3594,
@@ -19928,7 +20632,7 @@
         {
           "pet_id": 3596,
           "name": "针叶巡林",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3595,
@@ -19948,18 +20652,18 @@
     {
       "family_id": 195,
       "name": "水滴蛇进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 195,
       "chains": [
         {
           "family_id": 195,
           "name": "水滴蛇进化链",
-          "form": null,
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3597,
               "name": "水滴蛇",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -19977,7 +20681,7 @@
             {
               "pet_id": 3598,
               "name": "水蛇锁",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3597,
@@ -19995,7 +20699,7 @@
             {
               "pet_id": 3599,
               "name": "游蛇魔使",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3598,
@@ -20014,13 +20718,77 @@
           "final_pet_ids": [
             3599
           ]
+        },
+        {
+          "family_id": 300,
+          "name": "水滴蛇进化链（永生的样子）",
+          "form": "永生的样子",
+          "members": [
+            {
+              "pet_id": 3723,
+              "name": "水滴蛇",
+              "form": "永生的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "应对成功后，下次行动技能能耗-5。",
+                "name": "思维之盾",
+                "skill_id": 200248
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3723/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3724,
+              "name": "水蛇锁",
+              "form": "永生的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3723,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "水滴蛇升级到16级后进化为水蛇锁。",
+              "feature": {
+                "desc": "应对成功后，下次行动技能能耗-5。",
+                "name": "思维之盾",
+                "skill_id": 200248
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3724/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3725,
+              "name": "游蛇魔使",
+              "form": "永生的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3724,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "水蛇锁升级到36级后进化为游蛇魔使。",
+              "feature": {
+                "desc": "应对成功后，下次行动技能能耗-5。",
+                "name": "思维之盾",
+                "skill_id": 200248
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3725/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3725
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3597,
           "name": "水滴蛇",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -20038,7 +20806,7 @@
         {
           "pet_id": 3598,
           "name": "水蛇锁",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3597,
@@ -20056,7 +20824,7 @@
         {
           "pet_id": 3599,
           "name": "游蛇魔使",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3598,
@@ -20076,18 +20844,18 @@
     {
       "family_id": 196,
       "name": "小勇狮进化链",
-      "multi_form": false,
+      "multi_form": true,
       "base_chain_id": 196,
       "chains": [
         {
           "family_id": 196,
           "name": "小勇狮进化链",
-          "form": null,
+          "form": "本来的样子",
           "members": [
             {
               "pet_id": 3600,
               "name": "小勇狮",
-              "form": null,
+              "form": "本来的样子",
               "stage": 1,
               "display_order": 1,
               "previous_pet_id": null,
@@ -20105,7 +20873,7 @@
             {
               "pet_id": 3601,
               "name": "炽焰狮",
-              "form": null,
+              "form": "本来的样子",
               "stage": 2,
               "display_order": 2,
               "previous_pet_id": 3600,
@@ -20123,7 +20891,7 @@
             {
               "pet_id": 3602,
               "name": "炽心勇狮",
-              "form": null,
+              "form": "本来的样子",
               "stage": 3,
               "display_order": 3,
               "previous_pet_id": 3601,
@@ -20142,13 +20910,77 @@
           "final_pet_ids": [
             3602
           ]
+        },
+        {
+          "family_id": 301,
+          "name": "小勇狮进化链（永生的样子）",
+          "form": "永生的样子",
+          "members": [
+            {
+              "pet_id": 3726,
+              "name": "小勇狮",
+              "form": "永生的样子",
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "应对成功后，下次攻击威力翻倍。",
+                "name": "圣火骑士",
+                "skill_id": 200247
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3726/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3727,
+              "name": "炽焰狮",
+              "form": "永生的样子",
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3726,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "小勇狮升级到16级后进化为炽焰狮。",
+              "feature": {
+                "desc": "应对成功后，下次攻击威力翻倍。",
+                "name": "圣火骑士",
+                "skill_id": 200247
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3727/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3728,
+              "name": "炽心勇狮",
+              "form": "永生的样子",
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3727,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "炽焰狮升级到36级后进化为炽心勇狮。",
+              "feature": {
+                "desc": "应对成功后，下次攻击威力翻倍。",
+                "name": "圣火骑士",
+                "skill_id": 200247
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3728/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3728
+          ]
         }
       ],
       "members": [
         {
           "pet_id": 3600,
           "name": "小勇狮",
-          "form": null,
+          "form": "本来的样子",
           "stage": 1,
           "display_order": 1,
           "previous_pet_id": null,
@@ -20166,7 +20998,7 @@
         {
           "pet_id": 3601,
           "name": "炽焰狮",
-          "form": null,
+          "form": "本来的样子",
           "stage": 2,
           "display_order": 2,
           "previous_pet_id": 3600,
@@ -20184,7 +21016,7 @@
         {
           "pet_id": 3602,
           "name": "炽心勇狮",
-          "form": null,
+          "form": "本来的样子",
           "stage": 3,
           "display_order": 3,
           "previous_pet_id": 3601,
@@ -22016,6 +22848,254 @@
       ]
     },
     {
+      "family_id": 255,
+      "name": "菌宝进化链",
+      "multi_form": true,
+      "base_chain_id": 255,
+      "chains": [
+        {
+          "family_id": 255,
+          "name": "菌宝进化链（竹笙仔分支）",
+          "form": "竹笙仔分支",
+          "members": [
+            {
+              "pet_id": 3640,
+              "name": "菌宝",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+                "name": "菌丝领主",
+                "skill_id": 200356
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3640/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3641,
+              "name": "竹笙仔",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3640,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "菌宝升级到16级后进化为竹笙仔。",
+              "feature": {
+                "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+                "name": "菌丝领主",
+                "skill_id": 200356
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3641/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3642,
+              "name": "鬼笔伯爵",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3641,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "竹笙仔升级到32级后进化为鬼笔伯爵。",
+              "feature": {
+                "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+                "name": "菌丝领主",
+                "skill_id": 200356
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3642/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3642
+          ]
+        },
+        {
+          "family_id": 256,
+          "name": "菌宝进化链（芝芝酥分支）",
+          "form": "芝芝酥分支",
+          "members": [
+            {
+              "pet_id": 3640,
+              "name": "菌宝",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+                "name": "菌丝领主",
+                "skill_id": 200356
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3640/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3640
+          ]
+        },
+        {
+          "family_id": 257,
+          "name": "菌宝进化链（三坛枞分支）",
+          "form": "三坛枞分支",
+          "members": [
+            {
+              "pet_id": 3640,
+              "name": "菌宝",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+                "name": "菌丝领主",
+                "skill_id": 200356
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3640/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3640
+          ]
+        },
+        {
+          "family_id": 258,
+          "name": "菌宝进化链（小红侍分支）",
+          "form": "小红侍分支",
+          "members": [
+            {
+              "pet_id": 3640,
+              "name": "菌宝",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+                "name": "菌丝领主",
+                "skill_id": 200356
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3640/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3647,
+              "name": "小红侍",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3640,
+              "condition": "等级达到 16",
+              "condition_level": 16,
+              "evolution_description": "菌宝升级到16级后进化为小红侍。",
+              "feature": {
+                "desc": "在场时，双方每因降灵印记失去1能量，自己获得魔攻+60%",
+                "name": "亡灵头纱",
+                "skill_id": 200357
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3647/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3648,
+              "name": "绯纱魅影",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3647,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "小红侍升级到32级后进化为绯纱魅影。",
+              "feature": {
+                "desc": "在场时，双方每因降灵印记失去1能量，自己获得魔攻+60%",
+                "name": "亡灵头纱",
+                "skill_id": 200357
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3648/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3648
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3640,
+          "name": "菌宝",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+            "name": "菌丝领主",
+            "skill_id": 200356
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3640/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3641,
+          "name": "竹笙仔",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3640,
+          "condition": "等级达到 16",
+          "condition_level": 16,
+          "evolution_description": "菌宝升级到16级后进化为竹笙仔。",
+          "feature": {
+            "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+            "name": "菌丝领主",
+            "skill_id": 200356
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3641/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3642,
+          "name": "鬼笔伯爵",
+          "form": null,
+          "stage": 3,
+          "display_order": 3,
+          "previous_pet_id": 3641,
+          "condition": "等级达到 32",
+          "condition_level": 32,
+          "evolution_description": "竹笙仔升级到32级后进化为鬼笔伯爵。",
+          "feature": {
+            "desc": "在场时，双方每因光合印记回复1能量，自己获得魔攻+30%",
+            "name": "菌丝领主",
+            "skill_id": 200356
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3642/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
       "family_id": 263,
       "name": "加油海葵进化链",
       "multi_form": true,
@@ -22522,6 +23602,236 @@
       ]
     },
     {
+      "family_id": 277,
+      "name": "蔷薇茧进化链",
+      "multi_form": false,
+      "base_chain_id": 277,
+      "chains": [
+        {
+          "family_id": 277,
+          "name": "蔷薇茧进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3688,
+              "name": "蔷薇茧",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "攻击时驱散自己所有增益，每驱散1层，本次攻击威力+20%。",
+                "name": "飞身刺",
+                "skill_id": 200365
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3688/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3689,
+              "name": "具足秘剑",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3688,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "蔷薇茧升级到40级后进化为具足秘剑。",
+              "feature": {
+                "desc": "攻击时驱散自己所有增益，每驱散1层，本次攻击威力+20%。",
+                "name": "飞身刺",
+                "skill_id": 200365
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3689/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3689
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3688,
+          "name": "蔷薇茧",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "攻击时驱散自己所有增益，每驱散1层，本次攻击威力+20%。",
+            "name": "飞身刺",
+            "skill_id": 200365
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3688/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3689,
+          "name": "具足秘剑",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3688,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "蔷薇茧升级到40级后进化为具足秘剑。",
+          "feature": {
+            "desc": "攻击时驱散自己所有增益，每驱散1层，本次攻击威力+20%。",
+            "name": "飞身刺",
+            "skill_id": 200365
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3689/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 280,
+      "name": "毛线虫进化链",
+      "multi_form": true,
+      "base_chain_id": 280,
+      "chains": [
+        {
+          "family_id": 280,
+          "name": "毛线虫进化链（梭织团团分支）",
+          "form": "梭织团团分支",
+          "members": [
+            {
+              "pet_id": 3694,
+              "name": "毛线虫",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "获得2层萌化后变为针织哼哼，解除萌化，并回复50%生命。",
+                "name": "团毛球",
+                "skill_id": 200349
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3694/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3695,
+              "name": "梭织团团",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3694,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "毛线虫升级到36级后进化为梭织团团。",
+              "feature": {
+                "desc": "获得2层萌化后变为针织哼哼，解除萌化，并回复50%生命。",
+                "name": "团毛球",
+                "skill_id": 200349
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3695/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3695
+          ]
+        },
+        {
+          "family_id": 281,
+          "name": "毛线虫进化链（针织哼哼分支）",
+          "form": "针织哼哼分支",
+          "members": [
+            {
+              "pet_id": 3694,
+              "name": "毛线虫",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "获得2层萌化后变为针织哼哼，解除萌化，并回复50%生命。",
+                "name": "团毛球",
+                "skill_id": 200349
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3694/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3696,
+              "name": "针织哼哼",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3694,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "毛线虫升级到36级后进化为针织哼哼。",
+              "feature": {
+                "desc": "获得2层萌化后变为梭织团团，解除萌化，并获得物攻永久+50%",
+                "name": "理毛线",
+                "skill_id": 200350
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3696/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3696
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3694,
+          "name": "毛线虫",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "获得2层萌化后变为针织哼哼，解除萌化，并回复50%生命。",
+            "name": "团毛球",
+            "skill_id": 200349
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3694/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3695,
+          "name": "梭织团团",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3694,
+          "condition": "等级达到 36",
+          "condition_level": 36,
+          "evolution_description": "毛线虫升级到36级后进化为梭织团团。",
+          "feature": {
+            "desc": "获得2层萌化后变为针织哼哼，解除萌化，并回复50%生命。",
+            "name": "团毛球",
+            "skill_id": 200349
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3695/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
       "family_id": 282,
       "name": "稻草人进化链",
       "multi_form": true,
@@ -22655,6 +23965,98 @@
             "skill_id": 200295
           },
           "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3698/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 285,
+      "name": "啄墓鸟进化链",
+      "multi_form": false,
+      "base_chain_id": 285,
+      "chains": [
+        {
+          "family_id": 285,
+          "name": "啄墓鸟进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3702,
+              "name": "啄墓鸟",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "在场时，若敌方受到中毒效果伤害，己方场下的随机精灵回复等量生命。",
+                "name": "药毒同源",
+                "skill_id": 200366
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3702/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3703,
+              "name": "除病鸟",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3702,
+              "condition": "等级达到 34",
+              "condition_level": 34,
+              "evolution_description": "啄墓鸟升级到34级后进化为除病鸟。",
+              "feature": {
+                "desc": "在场时，若敌方受到中毒效果伤害，己方场下的随机精灵回复等量生命。",
+                "name": "药毒同源",
+                "skill_id": 200366
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3703/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3703
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3702,
+          "name": "啄墓鸟",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "在场时，若敌方受到中毒效果伤害，己方场下的随机精灵回复等量生命。",
+            "name": "药毒同源",
+            "skill_id": 200366
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3702/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3703,
+          "name": "除病鸟",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3702,
+          "condition": "等级达到 34",
+          "condition_level": 34,
+          "evolution_description": "啄墓鸟升级到34级后进化为除病鸟。",
+          "feature": {
+            "desc": "在场时，若敌方受到中毒效果伤害，己方场下的随机精灵回复等量生命。",
+            "name": "药毒同源",
+            "skill_id": 200366
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3703/icon.png",
           "is_final": true
         }
       ]
@@ -23207,6 +24609,98 @@
             "skill_id": 200287
           },
           "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3730/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 295,
+      "name": "骨朵鸟进化链",
+      "multi_form": false,
+      "base_chain_id": 295,
+      "chains": [
+        {
+          "family_id": 295,
+          "name": "骨朵鸟进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3731,
+              "name": "骨朵鸟",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "若先于敌方行动，行动后获得附加中毒1",
+                "name": "花羽粉",
+                "skill_id": 200359
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3731/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3732,
+              "name": "紫花雀",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3731,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "骨朵鸟升级到40级后进化为紫花雀。",
+              "feature": {
+                "desc": "若先于敌方行动，行动后获得附加中毒1",
+                "name": "花羽粉",
+                "skill_id": 200359
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3732/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3732
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3731,
+          "name": "骨朵鸟",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "若先于敌方行动，行动后获得附加中毒1",
+            "name": "花羽粉",
+            "skill_id": 200359
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3731/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3732,
+          "name": "紫花雀",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3731,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "骨朵鸟升级到40级后进化为紫花雀。",
+          "feature": {
+            "desc": "若先于敌方行动，行动后获得附加中毒1",
+            "name": "花羽粉",
+            "skill_id": 200359
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3732/icon.png",
           "is_final": true
         }
       ]
@@ -25432,6 +26926,98 @@
       ]
     },
     {
+      "family_id": 325,
+      "name": "乌头蝇进化链",
+      "multi_form": false,
+      "base_chain_id": 325,
+      "chains": [
+        {
+          "family_id": 325,
+          "name": "乌头蝇进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3769,
+              "name": "乌头蝇",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "使用​能​耗​为小于等于1的​技能​时，​敌方​获得​「激怒」​技能​的​效果，​持续​3​回合。​",
+                "name": "霸王餐",
+                "skill_id": 200360
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3769/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3770,
+              "name": "乌蝇飞贼",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3769,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "乌头蝇升级到36级后进化为乌蝇飞贼。",
+              "feature": {
+                "desc": "使用​能​耗​为小于等于1的​技能​时，​敌方​获得​「激怒」​技能​的​效果，​持续​3​回合。​",
+                "name": "霸王餐",
+                "skill_id": 200360
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3770/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3770
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3769,
+          "name": "乌头蝇",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "使用​能​耗​为小于等于1的​技能​时，​敌方​获得​「激怒」​技能​的​效果，​持续​3​回合。​",
+            "name": "霸王餐",
+            "skill_id": 200360
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3769/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3770,
+          "name": "乌蝇飞贼",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3769,
+          "condition": "等级达到 36",
+          "condition_level": 36,
+          "evolution_description": "乌头蝇升级到36级后进化为乌蝇飞贼。",
+          "feature": {
+            "desc": "使用​能​耗​为小于等于1的​技能​时，​敌方​获得​「激怒」​技能​的​效果，​持续​3​回合。​",
+            "name": "霸王餐",
+            "skill_id": 200360
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3770/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
       "family_id": 326,
       "name": "小浣蛋进化链",
       "multi_form": false,
@@ -26219,6 +27805,134 @@
             "skill_id": 200317
           },
           "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3796/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 339,
+      "name": "小钻鼠进化链",
+      "multi_form": false,
+      "base_chain_id": 339,
+      "chains": [
+        {
+          "family_id": 339,
+          "name": "小钻鼠进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3781,
+              "name": "小钻鼠",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "双方精灵获得物防增益时，将其改为本精灵获得相同层数的物攻增益。",
+                "name": "转守为攻",
+                "skill_id": 200358
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3781/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3782,
+              "name": "钻钻鼠",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3781,
+              "condition": "等级达到 20",
+              "condition_level": 20,
+              "evolution_description": "小钻鼠升级到20级后进化为钻钻鼠。",
+              "feature": {
+                "desc": "双方精灵获得物防增益时，将其改为本精灵获得相同层数的物攻增益。",
+                "name": "转守为攻",
+                "skill_id": 200358
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3782/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3783,
+              "name": "霹雳旋风鼠",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3782,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "钻钻鼠升级到40级后进化为霹雳旋风鼠。",
+              "feature": {
+                "desc": "双方精灵获得物防增益时，将其改为本精灵获得相同层数的物攻增益。",
+                "name": "转守为攻",
+                "skill_id": 200358
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3783/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3783
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3781,
+          "name": "小钻鼠",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "双方精灵获得物防增益时，将其改为本精灵获得相同层数的物攻增益。",
+            "name": "转守为攻",
+            "skill_id": 200358
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3781/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3782,
+          "name": "钻钻鼠",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3781,
+          "condition": "等级达到 20",
+          "condition_level": 20,
+          "evolution_description": "小钻鼠升级到20级后进化为钻钻鼠。",
+          "feature": {
+            "desc": "双方精灵获得物防增益时，将其改为本精灵获得相同层数的物攻增益。",
+            "name": "转守为攻",
+            "skill_id": 200358
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3782/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3783,
+          "name": "霹雳旋风鼠",
+          "form": null,
+          "stage": 3,
+          "display_order": 3,
+          "previous_pet_id": 3782,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "钻钻鼠升级到40级后进化为霹雳旋风鼠。",
+          "feature": {
+            "desc": "双方精灵获得物防增益时，将其改为本精灵获得相同层数的物攻增益。",
+            "name": "转守为攻",
+            "skill_id": 200358
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3783/icon.png",
           "is_final": true
         }
       ]
@@ -27482,6 +29196,226 @@
       ]
     },
     {
+      "family_id": 357,
+      "name": "鹭灯进化链",
+      "multi_form": false,
+      "base_chain_id": 357,
+      "chains": [
+        {
+          "family_id": 357,
+          "name": "鹭灯进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3825,
+              "name": "鹭灯",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "双方每使用1种不同的共鸣魔法，自己获得80%减伤，持续1回合。（场下触发时可储存）",
+                "name": "共鸣拟态",
+                "skill_id": 200354
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3825/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3826,
+              "name": "光怪鹭",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3825,
+              "condition": "等级达到 34",
+              "condition_level": 34,
+              "evolution_description": "鹭灯升级到34级后进化为光怪鹭。",
+              "feature": {
+                "desc": "双方每使用1种不同的共鸣魔法，自己获得80%减伤，持续1回合。（场下触发时可储存）",
+                "name": "共鸣拟态",
+                "skill_id": 200354
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3826/icon.png",
+              "is_final": true
+            },
+            {
+              "pet_id": 5070,
+              "name": "失光迷鹭",
+              "form": null,
+              "stage": 2,
+              "display_order": 3,
+              "previous_pet_id": 3826,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "光怪鹭首领化后成为失光迷鹭。",
+              "feature": {
+                "desc": "双方每使用1种不同的共鸣魔法，自己获得80%减伤，持续2回合。（场下触发时可储存）",
+                "name": "同调拟态",
+                "skill_id": 280042
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5070/icon.png",
+              "is_final": false
+            }
+          ],
+          "final_pet_ids": [
+            3826
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3825,
+          "name": "鹭灯",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "双方每使用1种不同的共鸣魔法，自己获得80%减伤，持续1回合。（场下触发时可储存）",
+            "name": "共鸣拟态",
+            "skill_id": 200354
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3825/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3826,
+          "name": "光怪鹭",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3825,
+          "condition": "等级达到 34",
+          "condition_level": 34,
+          "evolution_description": "鹭灯升级到34级后进化为光怪鹭。",
+          "feature": {
+            "desc": "双方每使用1种不同的共鸣魔法，自己获得80%减伤，持续1回合。（场下触发时可储存）",
+            "name": "共鸣拟态",
+            "skill_id": 200354
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3826/icon.png",
+          "is_final": true
+        },
+        {
+          "pet_id": 5070,
+          "name": "失光迷鹭",
+          "form": null,
+          "stage": 2,
+          "display_order": 3,
+          "previous_pet_id": 3826,
+          "condition": "首领化",
+          "condition_level": null,
+          "evolution_description": "光怪鹭首领化后成为失光迷鹭。",
+          "feature": {
+            "desc": "双方每使用1种不同的共鸣魔法，自己获得80%减伤，持续2回合。（场下触发时可储存）",
+            "name": "同调拟态",
+            "skill_id": 280042
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5070/icon.png",
+          "is_final": false
+        }
+      ]
+    },
+    {
+      "family_id": 358,
+      "name": "钨思猴进化链",
+      "multi_form": false,
+      "base_chain_id": 358,
+      "chains": [
+        {
+          "family_id": 358,
+          "name": "钨思猴进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3827,
+              "name": "钨思猴",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "入场后首回合，携带的光系攻击技能，随机获得1个携带技能的迸发效果。",
+                "name": "灵光一闪",
+                "skill_id": 200355
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3827/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3828,
+              "name": "狐光大师",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3827,
+              "condition": "等级达到 34",
+              "condition_level": 34,
+              "evolution_description": "钨思猴升级到34级后进化为狐光大师。",
+              "feature": {
+                "desc": "入场后首回合，携带的光系攻击技能，随机获得1个携带技能的迸发效果。",
+                "name": "灵光一闪",
+                "skill_id": 200355
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3828/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3828
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3827,
+          "name": "钨思猴",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "入场后首回合，携带的光系攻击技能，随机获得1个携带技能的迸发效果。",
+            "name": "灵光一闪",
+            "skill_id": 200355
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3827/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3828,
+          "name": "狐光大师",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3827,
+          "condition": "等级达到 34",
+          "condition_level": 34,
+          "evolution_description": "钨思猴升级到34级后进化为狐光大师。",
+          "feature": {
+            "desc": "入场后首回合，携带的光系攻击技能，随机获得1个携带技能的迸发效果。",
+            "name": "灵光一闪",
+            "skill_id": 200355
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3828/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
       "family_id": 360,
       "name": "涟漪白发路路进化链",
       "multi_form": false,
@@ -27533,6 +29467,1934 @@
             "skill_id": 200373
           },
           "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3831/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 361,
+      "name": "削削猬进化链",
+      "multi_form": false,
+      "base_chain_id": 361,
+      "chains": [
+        {
+          "family_id": 361,
+          "name": "削削猬进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3832,
+              "name": "削削猬",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "自己攻击时，使用的普通系技能会造成随机系别的伤害，且威力+20%。",
+                "name": "魔法彩铅",
+                "skill_id": 200370
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3832/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3833,
+              "name": "彩尖猬",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3832,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "削削猬升级到40级后进化为彩尖猬。",
+              "feature": {
+                "desc": "自己攻击时，使用的普通系技能会造成随机系别的伤害，且威力+20%。",
+                "name": "魔法彩铅",
+                "skill_id": 200370
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3833/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3833
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3832,
+          "name": "削削猬",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "自己攻击时，使用的普通系技能会造成随机系别的伤害，且威力+20%。",
+            "name": "魔法彩铅",
+            "skill_id": 200370
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3832/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3833,
+          "name": "彩尖猬",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3832,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "削削猬升级到40级后进化为彩尖猬。",
+          "feature": {
+            "desc": "自己攻击时，使用的普通系技能会造成随机系别的伤害，且威力+20%。",
+            "name": "魔法彩铅",
+            "skill_id": 200370
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3833/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 362,
+      "name": "晃晃驹进化链",
+      "multi_form": false,
+      "base_chain_id": 362,
+      "chains": [
+        {
+          "family_id": 362,
+          "name": "晃晃驹进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3834,
+              "name": "晃晃驹",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "攻击和受到攻击时，无视敌方的攻防属性增益和属性减益。",
+                "name": "童心",
+                "skill_id": 200343
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3834/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3835,
+              "name": "不倒奇驹",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3834,
+              "condition": "等级达到 35",
+              "condition_level": 35,
+              "evolution_description": "晃晃驹升级到35级后进化为不倒奇驹。",
+              "feature": {
+                "desc": "攻击和受到攻击时，无视敌方的攻防属性增益和属性减益。",
+                "name": "童心",
+                "skill_id": 200343
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3835/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3835
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3834,
+          "name": "晃晃驹",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "攻击和受到攻击时，无视敌方的攻防属性增益和属性减益。",
+            "name": "童心",
+            "skill_id": 200343
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3834/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3835,
+          "name": "不倒奇驹",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3834,
+          "condition": "等级达到 35",
+          "condition_level": 35,
+          "evolution_description": "晃晃驹升级到35级后进化为不倒奇驹。",
+          "feature": {
+            "desc": "攻击和受到攻击时，无视敌方的攻防属性增益和属性减益。",
+            "name": "童心",
+            "skill_id": 200343
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3835/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 364,
+      "name": "弹珠猪进化链",
+      "multi_form": false,
+      "base_chain_id": 364,
+      "chains": [
+        {
+          "family_id": 364,
+          "name": "弹珠猪进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3837,
+              "name": "弹珠猪",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "若自己在有萌化时受到攻击，立即离场并解除萌化。",
+                "name": "弹溜溜",
+                "skill_id": 200344
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3837/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3838,
+              "name": "七珠猪",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3837,
+              "condition": "等级达到 35",
+              "condition_level": 35,
+              "evolution_description": "弹珠猪升级到35级后进化为七珠猪。",
+              "feature": {
+                "desc": "若自己在有萌化时受到攻击，立即离场并解除萌化。",
+                "name": "弹溜溜",
+                "skill_id": 200344
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3838/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3838
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3837,
+          "name": "弹珠猪",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "若自己在有萌化时受到攻击，立即离场并解除萌化。",
+            "name": "弹溜溜",
+            "skill_id": 200344
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3837/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3838,
+          "name": "七珠猪",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3837,
+          "condition": "等级达到 35",
+          "condition_level": 35,
+          "evolution_description": "弹珠猪升级到35级后进化为七珠猪。",
+          "feature": {
+            "desc": "若自己在有萌化时受到攻击，立即离场并解除萌化。",
+            "name": "弹溜溜",
+            "skill_id": 200344
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3838/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 365,
+      "name": "风信舟进化链",
+      "multi_form": false,
+      "base_chain_id": 365,
+      "chains": [
+        {
+          "family_id": 365,
+          "name": "风信舟进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3839,
+              "name": "风信舟",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "使用本系技能后，敌方失去1能量，且2回合后（含本回合）场上的己方精灵回复3能量。",
+                "name": "致：未来",
+                "skill_id": 200345
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3839/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3840,
+              "name": "寄远舟",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3839,
+              "condition": "等级达到 39",
+              "condition_level": 39,
+              "evolution_description": "风信舟升级到39级后进化为寄远舟。",
+              "feature": {
+                "desc": "使用本系技能后，敌方失去1能量，且2回合后（含本回合）场上的己方精灵回复3能量。",
+                "name": "致：未来",
+                "skill_id": 200345
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3840/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3840
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3839,
+          "name": "风信舟",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "使用本系技能后，敌方失去1能量，且2回合后（含本回合）场上的己方精灵回复3能量。",
+            "name": "致：未来",
+            "skill_id": 200345
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3839/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3840,
+          "name": "寄远舟",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3839,
+          "condition": "等级达到 39",
+          "condition_level": 39,
+          "evolution_description": "风信舟升级到39级后进化为寄远舟。",
+          "feature": {
+            "desc": "使用本系技能后，敌方失去1能量，且2回合后（含本回合）场上的己方精灵回复3能量。",
+            "name": "致：未来",
+            "skill_id": 200345
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3840/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 366,
+      "name": "冰虎宝进化链",
+      "multi_form": false,
+      "base_chain_id": 366,
+      "chains": [
+        {
+          "family_id": 366,
+          "name": "冰虎宝进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3338,
+              "name": "冰虎宝",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "攻击后会额外造成1次冰系物理伤害，威力为敌方携带技能能耗的6倍。自己携带技能威力-30%。",
+                "name": "虎啸",
+                "skill_id": 200369
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3338/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3339,
+              "name": "冰晶虎",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3338,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "冰虎宝升级到32级后进化为冰晶虎。",
+              "feature": {
+                "desc": "攻击后会额外造成1次冰系物理伤害，威力为敌方携带技能能耗的6倍。自己携带技能威力-30%。",
+                "name": "虎啸",
+                "skill_id": 200369
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3339/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3340,
+              "name": "冰晶古齿虎",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3339,
+              "condition": "等级达到 48",
+              "condition_level": 48,
+              "evolution_description": "冰晶虎升级到48级后进化为冰晶古齿虎。",
+              "feature": {
+                "desc": "攻击后会额外造成1次冰系物理伤害，威力为敌方携带技能能耗的6倍。自己携带技能威力-30%。",
+                "name": "虎啸",
+                "skill_id": 200369
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3340/icon.png",
+              "is_final": true
+            },
+            {
+              "pet_id": 5069,
+              "name": "古齿帝牙",
+              "form": null,
+              "stage": 3,
+              "display_order": 4,
+              "previous_pet_id": 3340,
+              "condition": "首领化",
+              "condition_level": null,
+              "evolution_description": "冰晶古齿虎首领化后成为古齿帝牙。",
+              "feature": {
+                "desc": "攻击后会额外造成2次冰系物理伤害，威力为敌方携带技能能耗的4倍。自己携带技能威力-30%。",
+                "name": "骑士誓言",
+                "skill_id": 280043
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5069/icon.png",
+              "is_final": false
+            }
+          ],
+          "final_pet_ids": [
+            3340
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3338,
+          "name": "冰虎宝",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "攻击后会额外造成1次冰系物理伤害，威力为敌方携带技能能耗的6倍。自己携带技能威力-30%。",
+            "name": "虎啸",
+            "skill_id": 200369
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3338/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3339,
+          "name": "冰晶虎",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3338,
+          "condition": "等级达到 32",
+          "condition_level": 32,
+          "evolution_description": "冰虎宝升级到32级后进化为冰晶虎。",
+          "feature": {
+            "desc": "攻击后会额外造成1次冰系物理伤害，威力为敌方携带技能能耗的6倍。自己携带技能威力-30%。",
+            "name": "虎啸",
+            "skill_id": 200369
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3339/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3340,
+          "name": "冰晶古齿虎",
+          "form": null,
+          "stage": 3,
+          "display_order": 3,
+          "previous_pet_id": 3339,
+          "condition": "等级达到 48",
+          "condition_level": 48,
+          "evolution_description": "冰晶虎升级到48级后进化为冰晶古齿虎。",
+          "feature": {
+            "desc": "攻击后会额外造成1次冰系物理伤害，威力为敌方携带技能能耗的6倍。自己携带技能威力-30%。",
+            "name": "虎啸",
+            "skill_id": 200369
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3340/icon.png",
+          "is_final": true
+        },
+        {
+          "pet_id": 5069,
+          "name": "古齿帝牙",
+          "form": null,
+          "stage": 3,
+          "display_order": 4,
+          "previous_pet_id": 3340,
+          "condition": "首领化",
+          "condition_level": null,
+          "evolution_description": "冰晶古齿虎首领化后成为古齿帝牙。",
+          "feature": {
+            "desc": "攻击后会额外造成2次冰系物理伤害，威力为敌方携带技能能耗的4倍。自己携带技能威力-30%。",
+            "name": "骑士誓言",
+            "skill_id": 280043
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/5069/icon.png",
+          "is_final": false
+        }
+      ]
+    },
+    {
+      "family_id": 367,
+      "name": "沙燕儿进化链",
+      "multi_form": false,
+      "base_chain_id": 367,
+      "chains": [
+        {
+          "family_id": 367,
+          "name": "沙燕儿进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3841,
+              "name": "沙燕儿",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "离场后，更换入场的精灵下次行动速度+80。",
+                "name": "纸鸢乘风",
+                "skill_id": 200346
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3841/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3842,
+              "name": "纸鸢儿",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3841,
+              "condition": "等级达到 39",
+              "condition_level": 39,
+              "evolution_description": "沙燕儿升级到39级后进化为纸鸢儿。",
+              "feature": {
+                "desc": "离场后，更换入场的精灵下次行动速度+80。",
+                "name": "纸鸢乘风",
+                "skill_id": 200346
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3842/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3842
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3841,
+          "name": "沙燕儿",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "离场后，更换入场的精灵下次行动速度+80。",
+            "name": "纸鸢乘风",
+            "skill_id": 200346
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3841/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3842,
+          "name": "纸鸢儿",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3841,
+          "condition": "等级达到 39",
+          "condition_level": 39,
+          "evolution_description": "沙燕儿升级到39级后进化为纸鸢儿。",
+          "feature": {
+            "desc": "离场后，更换入场的精灵下次行动速度+80。",
+            "name": "纸鸢乘风",
+            "skill_id": 200346
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3842/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 369,
+      "name": "火榴粒进化链",
+      "multi_form": false,
+      "base_chain_id": 369,
+      "chains": [
+        {
+          "family_id": 369,
+          "name": "火榴粒进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3845,
+              "name": "火榴粒",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "每层衰减的灼烧会使自己获得20%吸血。",
+                "name": "血与火之诗",
+                "skill_id": 200361
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3845/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3846,
+              "name": "猩红榴火",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3845,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "火榴粒升级到36级后进化为猩红榴火。",
+              "feature": {
+                "desc": "每层衰减的灼烧会使自己获得20%吸血。",
+                "name": "血与火之诗",
+                "skill_id": 200361
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3846/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3846
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3845,
+          "name": "火榴粒",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "每层衰减的灼烧会使自己获得20%吸血。",
+            "name": "血与火之诗",
+            "skill_id": 200361
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3845/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3846,
+          "name": "猩红榴火",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3845,
+          "condition": "等级达到 36",
+          "condition_level": 36,
+          "evolution_description": "火榴粒升级到36级后进化为猩红榴火。",
+          "feature": {
+            "desc": "每层衰减的灼烧会使自己获得20%吸血。",
+            "name": "血与火之诗",
+            "skill_id": 200361
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3846/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 370,
+      "name": "爱米鼠进化链",
+      "multi_form": false,
+      "base_chain_id": 370,
+      "chains": [
+        {
+          "family_id": 370,
+          "name": "爱米鼠进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3847,
+              "name": "爱米鼠",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "若敌方精灵使用非本系技能，获得8层灼烧。",
+                "name": "膨化",
+                "skill_id": 200347
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3847/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3848,
+              "name": "爆米栗鼠",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3847,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "爱米鼠升级到32级后进化为爆米栗鼠。",
+              "feature": {
+                "desc": "若敌方精灵使用非本系技能，获得8层灼烧。",
+                "name": "膨化",
+                "skill_id": 200347
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3848/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3848
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3847,
+          "name": "爱米鼠",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "若敌方精灵使用非本系技能，获得8层灼烧。",
+            "name": "膨化",
+            "skill_id": 200347
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3847/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3848,
+          "name": "爆米栗鼠",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3847,
+          "condition": "等级达到 32",
+          "condition_level": 32,
+          "evolution_description": "爱米鼠升级到32级后进化为爆米栗鼠。",
+          "feature": {
+            "desc": "若敌方精灵使用非本系技能，获得8层灼烧。",
+            "name": "膨化",
+            "skill_id": 200347
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3848/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 371,
+      "name": "藻龙骨进化链",
+      "multi_form": true,
+      "base_chain_id": 371,
+      "chains": [
+        {
+          "family_id": 371,
+          "name": "藻龙骨进化链（藻目舟分支）",
+          "form": "藻目舟分支",
+          "members": [
+            {
+              "pet_id": 3849,
+              "name": "藻龙骨",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "行动时，自己每有1能量，技能威力+10%（最多+100%）。",
+                "name": "拖龙骨",
+                "skill_id": 200362
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3849/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3850,
+              "name": "藻目舟",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3849,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "藻龙骨升级到40级后进化为藻目舟。",
+              "feature": {
+                "desc": "行动时，自己每有1能量，技能威力+10%（最多+100%）。",
+                "name": "拖龙骨",
+                "skill_id": 200362
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3850/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3850
+          ]
+        },
+        {
+          "family_id": 372,
+          "name": "藻龙骨进化链（朽木船分支）",
+          "form": "朽木船分支",
+          "members": [
+            {
+              "pet_id": 3849,
+              "name": "藻龙骨",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "行动时，自己每有1能量，技能威力+10%（最多+100%）。",
+                "name": "拖龙骨",
+                "skill_id": 200362
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3849/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3851,
+              "name": "朽木船",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3849,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "藻龙骨升级到40级后进化为朽木船。",
+              "feature": {
+                "desc": "行动时，敌方每失去1能量（相较于10点），自己技能威力+10%。",
+                "name": "孤岛放逐",
+                "skill_id": 200363
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3851/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3851
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3849,
+          "name": "藻龙骨",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "行动时，自己每有1能量，技能威力+10%（最多+100%）。",
+            "name": "拖龙骨",
+            "skill_id": 200362
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3849/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3850,
+          "name": "藻目舟",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3849,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "藻龙骨升级到40级后进化为藻目舟。",
+          "feature": {
+            "desc": "行动时，自己每有1能量，技能威力+10%（最多+100%）。",
+            "name": "拖龙骨",
+            "skill_id": 200362
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3850/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 373,
+      "name": "褓宝豆进化链",
+      "multi_form": false,
+      "base_chain_id": 373,
+      "chains": [
+        {
+          "family_id": 373,
+          "name": "褓宝豆进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3852,
+              "name": "褓宝豆",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "使用2个不同的本系技能后，获得速度永久+50。",
+                "name": "交叉步法",
+                "skill_id": 200348
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3852/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3853,
+              "name": "轮滑豆",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3852,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "褓宝豆升级到32级后进化为轮滑豆。",
+              "feature": {
+                "desc": "使用2个不同的本系技能后，获得速度永久+50。",
+                "name": "交叉步法",
+                "skill_id": 200348
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3853/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3853
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3852,
+          "name": "褓宝豆",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "使用2个不同的本系技能后，获得速度永久+50。",
+            "name": "交叉步法",
+            "skill_id": 200348
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3852/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3853,
+          "name": "轮滑豆",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3852,
+          "condition": "等级达到 32",
+          "condition_level": 32,
+          "evolution_description": "褓宝豆升级到32级后进化为轮滑豆。",
+          "feature": {
+            "desc": "使用2个不同的本系技能后，获得速度永久+50。",
+            "name": "交叉步法",
+            "skill_id": 200348
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3853/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 375,
+      "name": "罗达械进化链",
+      "multi_form": false,
+      "base_chain_id": 375,
+      "chains": [
+        {
+          "family_id": 375,
+          "name": "罗达械进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3793,
+              "name": "罗达械",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+                "name": "定向保护",
+                "skill_id": 200364
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3793/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3794,
+              "name": "罗达战车",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3793,
+              "condition": "等级达到 30",
+              "condition_level": 30,
+              "evolution_description": "罗达械升级到30级后进化为罗达战车。",
+              "feature": {
+                "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+                "name": "定向保护",
+                "skill_id": 200364
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3794/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3795,
+              "name": "罗卡德",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3794,
+              "condition": "等级达到 50",
+              "condition_level": 50,
+              "evolution_description": "罗达战车升级到50级后进化为罗卡德。",
+              "feature": {
+                "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+                "name": "定向保护",
+                "skill_id": 200364
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3795/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3795
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3793,
+          "name": "罗达械",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+            "name": "定向保护",
+            "skill_id": 200364
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3793/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3794,
+          "name": "罗达战车",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3793,
+          "condition": "等级达到 30",
+          "condition_level": 30,
+          "evolution_description": "罗达械升级到30级后进化为罗达战车。",
+          "feature": {
+            "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+            "name": "定向保护",
+            "skill_id": 200364
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3794/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3795,
+          "name": "罗卡德",
+          "form": null,
+          "stage": 3,
+          "display_order": 3,
+          "previous_pet_id": 3794,
+          "condition": "等级达到 50",
+          "condition_level": 50,
+          "evolution_description": "罗达战车升级到50级后进化为罗卡德。",
+          "feature": {
+            "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+            "name": "定向保护",
+            "skill_id": 200364
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3795/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 377,
+      "name": "小糖罐进化链",
+      "multi_form": false,
+      "base_chain_id": 377,
+      "chains": [
+        {
+          "family_id": 377,
+          "name": "小糖罐进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3859,
+              "name": "小糖罐",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "每累计消耗10能量，己方队伍获得5次随机奉献。",
+                "name": "甜味信息素",
+                "skill_id": 200351
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3859/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3860,
+              "name": "蜜糖砂翁",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3859,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "小糖罐升级到36级后进化为蜜糖砂翁。",
+              "feature": {
+                "desc": "每累计消耗10能量，己方队伍获得5次随机奉献。",
+                "name": "甜味信息素",
+                "skill_id": 200351
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3860/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3860
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3859,
+          "name": "小糖罐",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "每累计消耗10能量，己方队伍获得5次随机奉献。",
+            "name": "甜味信息素",
+            "skill_id": 200351
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3859/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3860,
+          "name": "蜜糖砂翁",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3859,
+          "condition": "等级达到 36",
+          "condition_level": 36,
+          "evolution_description": "小糖罐升级到36级后进化为蜜糖砂翁。",
+          "feature": {
+            "desc": "每累计消耗10能量，己方队伍获得5次随机奉献。",
+            "name": "甜味信息素",
+            "skill_id": 200351
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3860/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 378,
+      "name": "泡芙狸进化链",
+      "multi_form": false,
+      "base_chain_id": 378,
+      "chains": [
+        {
+          "family_id": 378,
+          "name": "泡芙狸进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3861,
+              "name": "泡芙狸",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "自己获得的属性增益和属性减益变为永久的。",
+                "name": "狐夹芙尾",
+                "skill_id": 200353
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3861/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3862,
+              "name": "闪电泡狐",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3861,
+              "condition": "等级达到 36",
+              "condition_level": 36,
+              "evolution_description": "泡芙狸升级到36级后进化为闪电泡狐。",
+              "feature": {
+                "desc": "自己获得的属性增益和属性减益变为永久的。",
+                "name": "狐夹芙尾",
+                "skill_id": 200353
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3862/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3862
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3861,
+          "name": "泡芙狸",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "自己获得的属性增益和属性减益变为永久的。",
+            "name": "狐夹芙尾",
+            "skill_id": 200353
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3861/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3862,
+          "name": "闪电泡狐",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3861,
+          "condition": "等级达到 36",
+          "condition_level": 36,
+          "evolution_description": "泡芙狸升级到36级后进化为闪电泡狐。",
+          "feature": {
+            "desc": "自己获得的属性增益和属性减益变为永久的。",
+            "name": "狐夹芙尾",
+            "skill_id": 200353
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3862/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 379,
+      "name": "红顶剑龙进化链",
+      "multi_form": false,
+      "base_chain_id": 379,
+      "chains": [
+        {
+          "family_id": 379,
+          "name": "红顶剑龙进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3863,
+              "name": "红顶剑龙",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "在场时，双方的精灵可以被萌化为精灵蛋。若敌方获得萌化，自己回合结束时也获得1层。",
+                "name": "诞生时的记忆",
+                "skill_id": 200341
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3863/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3864,
+              "name": "赤顶翼龙",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3863,
+              "condition": "等级达到 28",
+              "condition_level": 28,
+              "evolution_description": "红顶剑龙升级到28级后进化为赤顶翼龙。",
+              "feature": {
+                "desc": "在场时，双方的精灵可以被萌化为精灵蛋。若敌方获得萌化，自己回合结束时也获得1层。",
+                "name": "诞生时的记忆",
+                "skill_id": 200341
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3864/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3865,
+              "name": "幻晶龙炎",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3864,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "赤顶翼龙升级到40级后进化为幻晶龙炎。",
+              "feature": {
+                "desc": "在场时，双方的精灵可以被萌化为精灵蛋。若敌方获得萌化，自己回合结束时也获得1层。",
+                "name": "诞生时的记忆",
+                "skill_id": 200341
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3865/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3865
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3863,
+          "name": "红顶剑龙",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "在场时，双方的精灵可以被萌化为精灵蛋。若敌方获得萌化，自己回合结束时也获得1层。",
+            "name": "诞生时的记忆",
+            "skill_id": 200341
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3863/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3864,
+          "name": "赤顶翼龙",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3863,
+          "condition": "等级达到 28",
+          "condition_level": 28,
+          "evolution_description": "红顶剑龙升级到28级后进化为赤顶翼龙。",
+          "feature": {
+            "desc": "在场时，双方的精灵可以被萌化为精灵蛋。若敌方获得萌化，自己回合结束时也获得1层。",
+            "name": "诞生时的记忆",
+            "skill_id": 200341
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3864/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3865,
+          "name": "幻晶龙炎",
+          "form": null,
+          "stage": 3,
+          "display_order": 3,
+          "previous_pet_id": 3864,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "赤顶翼龙升级到40级后进化为幻晶龙炎。",
+          "feature": {
+            "desc": "在场时，双方的精灵可以被萌化为精灵蛋。若敌方获得萌化，自己回合结束时也获得1层。",
+            "name": "诞生时的记忆",
+            "skill_id": 200341
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3865/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 380,
+      "name": "堇楹苞进化链",
+      "multi_form": false,
+      "base_chain_id": 380,
+      "chains": [
+        {
+          "family_id": 380,
+          "name": "堇楹苞进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3562,
+              "name": "堇楹苞",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "在场时，敌方每因中毒效果累计失去100%生命，扣除1魔力值。力竭时，己方获得5层中毒印记。",
+                "name": "饮鸩止渴",
+                "skill_id": 200342
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3562/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3563,
+              "name": "蔓羽兽",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3562,
+              "condition": "等级达到 28",
+              "condition_level": 28,
+              "evolution_description": "堇楹苞升级到28级后进化为蔓羽兽。",
+              "feature": {
+                "desc": "在场时，敌方每因中毒效果累计失去100%生命，扣除1魔力值。力竭时，己方获得5层中毒印记。",
+                "name": "饮鸩止渴",
+                "skill_id": 200342
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3563/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3564,
+              "name": "厉毒鸩兽",
+              "form": null,
+              "stage": 3,
+              "display_order": 3,
+              "previous_pet_id": 3563,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "蔓羽兽升级到40级后进化为厉毒鸩兽。",
+              "feature": {
+                "desc": "在场时，敌方每因中毒效果累计失去100%生命，扣除1魔力值。力竭时，己方获得5层中毒印记。",
+                "name": "饮鸩止渴",
+                "skill_id": 200342
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3564/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3564
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3562,
+          "name": "堇楹苞",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "在场时，敌方每因中毒效果累计失去100%生命，扣除1魔力值。力竭时，己方获得5层中毒印记。",
+            "name": "饮鸩止渴",
+            "skill_id": 200342
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3562/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3563,
+          "name": "蔓羽兽",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3562,
+          "condition": "等级达到 28",
+          "condition_level": 28,
+          "evolution_description": "堇楹苞升级到28级后进化为蔓羽兽。",
+          "feature": {
+            "desc": "在场时，敌方每因中毒效果累计失去100%生命，扣除1魔力值。力竭时，己方获得5层中毒印记。",
+            "name": "饮鸩止渴",
+            "skill_id": 200342
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3563/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3564,
+          "name": "厉毒鸩兽",
+          "form": null,
+          "stage": 3,
+          "display_order": 3,
+          "previous_pet_id": 3563,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "蔓羽兽升级到40级后进化为厉毒鸩兽。",
+          "feature": {
+            "desc": "在场时，敌方每因中毒效果累计失去100%生命，扣除1魔力值。力竭时，己方获得5层中毒印记。",
+            "name": "饮鸩止渴",
+            "skill_id": 200342
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3564/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 381,
+      "name": "梦残卷进化链",
+      "multi_form": true,
+      "base_chain_id": 381,
+      "chains": [
+        {
+          "family_id": 381,
+          "name": "梦残卷进化链（曲率龙卷分支）",
+          "form": "曲率龙卷分支",
+          "members": [
+            {
+              "pet_id": 3586,
+              "name": "梦残卷",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "若本回合后于敌方行动，下次行动速度+155。",
+                "name": "段折翼",
+                "skill_id": 200367
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3586/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3587,
+              "name": "曲率龙卷",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3586,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "梦残卷升级到32级后进化为曲率龙卷。",
+              "feature": {
+                "desc": "若本回合后于敌方行动，下次行动速度+155。",
+                "name": "段折翼",
+                "skill_id": 200367
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3587/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3587
+          ]
+        },
+        {
+          "family_id": 382,
+          "name": "梦残卷进化链（曲率飞鱼分支）",
+          "form": "曲率飞鱼分支",
+          "members": [
+            {
+              "pet_id": 3586,
+              "name": "梦残卷",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "若本回合后于敌方行动，下次行动速度+155。",
+                "name": "段折翼",
+                "skill_id": 200367
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3586/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3588,
+              "name": "曲率飞鱼",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3586,
+              "condition": "等级达到 32",
+              "condition_level": 32,
+              "evolution_description": "梦残卷升级到32级后进化为曲率飞鱼。",
+              "feature": {
+                "desc": "若本回合使用技能的能耗高于敌方，下次行动能耗-3。",
+                "name": "反折鳍",
+                "skill_id": 200368
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3588/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3588
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3586,
+          "name": "梦残卷",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "若本回合后于敌方行动，下次行动速度+155。",
+            "name": "段折翼",
+            "skill_id": 200367
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3586/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3587,
+          "name": "曲率龙卷",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3586,
+          "condition": "等级达到 32",
+          "condition_level": 32,
+          "evolution_description": "梦残卷升级到32级后进化为曲率龙卷。",
+          "feature": {
+            "desc": "若本回合后于敌方行动，下次行动速度+155。",
+            "name": "段折翼",
+            "skill_id": 200367
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3587/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 383,
+      "name": "小皮擦进化链",
+      "multi_form": false,
+      "base_chain_id": 383,
+      "chains": [
+        {
+          "family_id": 383,
+          "name": "小皮擦进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3866,
+              "name": "小皮擦",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "自己受击时，敌方使用的技能只能造成普通系的伤害。",
+                "name": "修正擦除",
+                "skill_id": 200371
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3866/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3867,
+              "name": "抹抹擦",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3866,
+              "condition": "等级达到 40",
+              "condition_level": 40,
+              "evolution_description": "小皮擦升级到40级后进化为抹抹擦。",
+              "feature": {
+                "desc": "自己受击时，敌方使用的技能只能造成普通系的伤害。",
+                "name": "修正擦除",
+                "skill_id": 200371
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3867/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3867
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3866,
+          "name": "小皮擦",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "自己受击时，敌方使用的技能只能造成普通系的伤害。",
+            "name": "修正擦除",
+            "skill_id": 200371
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3866/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3867,
+          "name": "抹抹擦",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3866,
+          "condition": "等级达到 40",
+          "condition_level": 40,
+          "evolution_description": "小皮擦升级到40级后进化为抹抹擦。",
+          "feature": {
+            "desc": "自己受击时，敌方使用的技能只能造成普通系的伤害。",
+            "name": "修正擦除",
+            "skill_id": 200371
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3867/icon.png",
+          "is_final": true
+        }
+      ]
+    },
+    {
+      "family_id": 384,
+      "name": "星云羔进化链",
+      "multi_form": false,
+      "base_chain_id": 384,
+      "chains": [
+        {
+          "family_id": 384,
+          "name": "星云羔进化链",
+          "form": null,
+          "members": [
+            {
+              "pet_id": 3868,
+              "name": "星云羔",
+              "form": null,
+              "stage": 1,
+              "display_order": 1,
+              "previous_pet_id": null,
+              "condition": null,
+              "condition_level": null,
+              "evolution_description": null,
+              "feature": {
+                "desc": "首次入场时，获得27层随机属性增益。",
+                "name": "星汉灿烂",
+                "skill_id": 200372
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3868/icon.png",
+              "is_final": false
+            },
+            {
+              "pet_id": 3869,
+              "name": "银汉牧羊",
+              "form": null,
+              "stage": 2,
+              "display_order": 2,
+              "previous_pet_id": 3868,
+              "condition": "等级达到 39",
+              "condition_level": 39,
+              "evolution_description": "星云羔升级到39级后进化为银汉牧羊。",
+              "feature": {
+                "desc": "首次入场时，获得27层随机属性增益。",
+                "name": "星汉灿烂",
+                "skill_id": 200372
+              },
+              "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3869/icon.png",
+              "is_final": true
+            }
+          ],
+          "final_pet_ids": [
+            3869
+          ]
+        }
+      ],
+      "members": [
+        {
+          "pet_id": 3868,
+          "name": "星云羔",
+          "form": null,
+          "stage": 1,
+          "display_order": 1,
+          "previous_pet_id": null,
+          "condition": null,
+          "condition_level": null,
+          "evolution_description": null,
+          "feature": {
+            "desc": "首次入场时，获得27层随机属性增益。",
+            "name": "星汉灿烂",
+            "skill_id": 200372
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3868/icon.png",
+          "is_final": false
+        },
+        {
+          "pet_id": 3869,
+          "name": "银汉牧羊",
+          "form": null,
+          "stage": 2,
+          "display_order": 2,
+          "previous_pet_id": 3868,
+          "condition": "等级达到 39",
+          "condition_level": 39,
+          "evolution_description": "星云羔升级到39级后进化为银汉牧羊。",
+          "feature": {
+            "desc": "首次入场时，获得27层随机属性增益。",
+            "name": "星汉灿烂",
+            "skill_id": 200372
+          },
+          "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/pets/3869/icon.png",
           "is_final": true
         }
       ]
@@ -27660,6 +31522,9 @@
     "3130": 52,
     "3131": 52,
     "3132": 52,
+    "3133": 53,
+    "3134": 53,
+    "3135": 53,
     "3136": 54,
     "3137": 54,
     "3138": 54,
@@ -27815,6 +31680,9 @@
     "3333": 124,
     "3334": 124,
     "3335": 124,
+    "3338": 366,
+    "3339": 366,
+    "3340": 366,
     "3341": 330,
     "3342": 330,
     "3343": 330,
@@ -27983,6 +31851,9 @@
     "3557": 225,
     "3558": 225,
     "3559": 225,
+    "3562": 380,
+    "3563": 380,
+    "3564": 380,
     "3565": 192,
     "3566": 192,
     "3568": 193,
@@ -28000,6 +31871,9 @@
     "3583": 234,
     "3584": 234,
     "3585": 234,
+    "3586": 381,
+    "3587": 381,
+    "3588": 381,
     "3589": 312,
     "3590": 312,
     "3591": 303,
@@ -28032,6 +31906,11 @@
     "3618": 200,
     "3619": 200,
     "3620": 240,
+    "3640": 255,
+    "3641": 255,
+    "3642": 255,
+    "3647": 255,
+    "3648": 255,
     "3659": 263,
     "3660": 263,
     "3663": 265,
@@ -28042,8 +31921,15 @@
     "3678": 272,
     "3683": 275,
     "3684": 275,
+    "3688": 277,
+    "3689": 277,
+    "3694": 280,
+    "3695": 280,
+    "3696": 280,
     "3697": 282,
     "3698": 282,
+    "3702": 285,
+    "3703": 285,
     "3704": 286,
     "3705": 286,
     "3706": 287,
@@ -28054,8 +31940,19 @@
     "3711": 289,
     "3718": 293,
     "3719": 293,
+    "3720": 194,
+    "3721": 194,
+    "3722": 194,
+    "3723": 195,
+    "3724": 195,
+    "3725": 195,
+    "3726": 196,
+    "3727": 196,
+    "3728": 196,
     "3729": 294,
     "3730": 294,
+    "3731": 295,
+    "3732": 295,
     "3733": 296,
     "3734": 296,
     "3735": 296,
@@ -28090,14 +31987,22 @@
     "3766": 323,
     "3767": 324,
     "3768": 324,
+    "3769": 325,
+    "3770": 325,
     "3771": 326,
     "3772": 326,
     "3773": 327,
     "3774": 327,
     "3775": 328,
     "3776": 328,
+    "3781": 339,
+    "3782": 339,
+    "3783": 339,
     "3784": 335,
     "3785": 335,
+    "3793": 375,
+    "3794": 375,
+    "3795": 375,
     "3796": 336,
     "3797": 344,
     "3798": 344,
@@ -28127,7 +32032,51 @@
     "3822": 356,
     "3823": 356,
     "3824": 356,
+    "3825": 357,
+    "3826": 357,
+    "3827": 358,
+    "3828": 358,
+    "3829": 14,
+    "3830": 14,
     "3831": 360,
+    "3832": 361,
+    "3833": 361,
+    "3834": 362,
+    "3835": 362,
+    "3836": 23,
+    "3837": 364,
+    "3838": 364,
+    "3839": 365,
+    "3840": 365,
+    "3841": 367,
+    "3842": 367,
+    "3843": 67,
+    "3844": 67,
+    "3845": 369,
+    "3846": 369,
+    "3847": 370,
+    "3848": 370,
+    "3849": 371,
+    "3850": 371,
+    "3851": 371,
+    "3852": 373,
+    "3853": 373,
+    "3854": 143,
+    "3855": 143,
+    "3856": 108,
+    "3857": 108,
+    "3858": 108,
+    "3859": 377,
+    "3860": 377,
+    "3861": 378,
+    "3862": 378,
+    "3863": 379,
+    "3864": 379,
+    "3865": 379,
+    "3866": 383,
+    "3867": 383,
+    "3868": 384,
+    "3869": 384,
     "3870": 32,
     "3871": 32,
     "3872": 183,
@@ -28146,6 +32095,13 @@
     "3897": 2,
     "3898": 2,
     "3899": 2,
+    "3900": 125,
+    "3901": 125,
+    "3902": 125,
+    "3903": 5,
+    "3904": 5,
+    "3905": 83,
+    "3906": 83,
     "3907": 318,
     "3908": 318,
     "3909": 47,
@@ -28218,8 +32174,14 @@
     "5066": 168,
     "5067": 99,
     "5068": 63,
+    "5069": 366,
+    "5070": 357,
+    "5071": 134,
+    "5072": 143,
+    "5074": 67,
     "5075": 32,
     "5076": 47,
+    "5077": 67,
     "5078": 4,
     "5079": 1,
     "5080": 2,
@@ -28347,6 +32309,9 @@
     "3130": 52,
     "3131": 52,
     "3132": 52,
+    "3133": 53,
+    "3134": 53,
+    "3135": 53,
     "3136": 54,
     "3137": 54,
     "3138": 54,
@@ -28502,6 +32467,9 @@
     "3333": 124,
     "3334": 124,
     "3335": 124,
+    "3338": 366,
+    "3339": 366,
+    "3340": 366,
     "3341": 330,
     "3342": 330,
     "3343": 330,
@@ -28670,6 +32638,9 @@
     "3557": 230,
     "3558": 231,
     "3559": 232,
+    "3562": 380,
+    "3563": 380,
+    "3564": 380,
     "3565": 192,
     "3566": 192,
     "3568": 193,
@@ -28687,6 +32658,9 @@
     "3583": 234,
     "3584": 235,
     "3585": 235,
+    "3586": 381,
+    "3587": 381,
+    "3588": 382,
     "3589": 312,
     "3590": 312,
     "3591": 303,
@@ -28719,6 +32693,11 @@
     "3618": 200,
     "3619": 200,
     "3620": 240,
+    "3640": 255,
+    "3641": 255,
+    "3642": 255,
+    "3647": 258,
+    "3648": 258,
     "3659": 263,
     "3660": 263,
     "3663": 265,
@@ -28729,8 +32708,15 @@
     "3678": 272,
     "3683": 275,
     "3684": 275,
+    "3688": 277,
+    "3689": 277,
+    "3694": 280,
+    "3695": 280,
+    "3696": 281,
     "3697": 282,
     "3698": 282,
+    "3702": 285,
+    "3703": 285,
     "3704": 286,
     "3705": 286,
     "3706": 287,
@@ -28741,8 +32727,19 @@
     "3711": 289,
     "3718": 293,
     "3719": 293,
+    "3720": 299,
+    "3721": 299,
+    "3722": 299,
+    "3723": 300,
+    "3724": 300,
+    "3725": 300,
+    "3726": 301,
+    "3727": 301,
+    "3728": 301,
     "3729": 294,
     "3730": 294,
+    "3731": 295,
+    "3732": 295,
     "3733": 296,
     "3734": 296,
     "3735": 296,
@@ -28777,14 +32774,22 @@
     "3766": 323,
     "3767": 324,
     "3768": 324,
+    "3769": 325,
+    "3770": 325,
     "3771": 326,
     "3772": 326,
     "3773": 327,
     "3774": 327,
     "3775": 328,
     "3776": 328,
+    "3781": 339,
+    "3782": 339,
+    "3783": 339,
     "3784": 335,
     "3785": 335,
+    "3793": 375,
+    "3794": 375,
+    "3795": 375,
     "3796": 336,
     "3797": 344,
     "3798": 344,
@@ -28814,7 +32819,51 @@
     "3822": 356,
     "3823": 356,
     "3824": 356,
+    "3825": 357,
+    "3826": 357,
+    "3827": 358,
+    "3828": 358,
+    "3829": 359,
+    "3830": 359,
     "3831": 360,
+    "3832": 361,
+    "3833": 361,
+    "3834": 362,
+    "3835": 362,
+    "3836": 363,
+    "3837": 364,
+    "3838": 364,
+    "3839": 365,
+    "3840": 365,
+    "3841": 367,
+    "3842": 367,
+    "3843": 368,
+    "3844": 368,
+    "3845": 369,
+    "3846": 369,
+    "3847": 370,
+    "3848": 370,
+    "3849": 371,
+    "3850": 371,
+    "3851": 372,
+    "3852": 373,
+    "3853": 373,
+    "3854": 374,
+    "3855": 374,
+    "3856": 376,
+    "3857": 376,
+    "3858": 376,
+    "3859": 377,
+    "3860": 377,
+    "3861": 378,
+    "3862": 378,
+    "3863": 379,
+    "3864": 379,
+    "3865": 379,
+    "3866": 383,
+    "3867": 383,
+    "3868": 384,
+    "3869": 384,
     "3870": 385,
     "3871": 385,
     "3872": 386,
@@ -28833,6 +32882,13 @@
     "3897": 397,
     "3898": 397,
     "3899": 397,
+    "3900": 398,
+    "3901": 398,
+    "3902": 398,
+    "3903": 399,
+    "3904": 399,
+    "3905": 400,
+    "3906": 400,
     "3907": 401,
     "3908": 401,
     "3909": 402,
@@ -28905,8 +32961,14 @@
     "5066": 168,
     "5067": 99,
     "5068": 63,
+    "5069": 366,
+    "5070": 357,
+    "5071": 134,
+    "5072": 143,
+    "5074": 67,
     "5075": 385,
     "5076": 402,
+    "5077": 368,
     "5078": 395,
     "5079": 396,
     "5080": 397,
@@ -28962,6 +33024,7 @@
     3126,
     3129,
     3132,
+    3135,
     3138,
     3141,
     3144,
@@ -29022,6 +33085,7 @@
     3323,
     3332,
     3335,
+    3340,
     3343,
     3346,
     3349,
@@ -29114,6 +33178,7 @@
     3557,
     3558,
     3559,
+    3564,
     3566,
     3569,
     3571,
@@ -29123,6 +33188,8 @@
     3579,
     3583,
     3585,
+    3587,
+    3588,
     3590,
     3593,
     3596,
@@ -29138,18 +33205,29 @@
     3617,
     3619,
     3620,
+    3640,
+    3642,
+    3648,
     3660,
     3664,
     3676,
     3678,
     3684,
+    3689,
+    3695,
+    3696,
     3698,
+    3703,
     3705,
     3707,
     3709,
     3711,
     3719,
+    3722,
+    3725,
+    3728,
     3730,
+    3732,
     3735,
     3737,
     3741,
@@ -29166,10 +33244,13 @@
     3763,
     3766,
     3768,
+    3770,
     3772,
     3774,
     3776,
+    3783,
     3785,
+    3795,
     3796,
     3798,
     3801,
@@ -29184,7 +33265,29 @@
     3819,
     3821,
     3824,
+    3826,
+    3828,
+    3830,
     3831,
+    3833,
+    3835,
+    3836,
+    3838,
+    3840,
+    3842,
+    3844,
+    3846,
+    3848,
+    3850,
+    3851,
+    3853,
+    3855,
+    3858,
+    3860,
+    3862,
+    3865,
+    3867,
+    3869,
     3871,
     3872,
     3874,
@@ -29193,6 +33296,9 @@
     3893,
     3896,
     3899,
+    3902,
+    3904,
+    3906,
     3908,
     3911
   ],
