@@ -86257,7 +86257,7 @@
       "season": null,
       "feature": {
         "name": "霸王餐",
-        "desc": "使用​能​耗​为小于等于1的​技能​时，​敌方​获得​「激怒」​技能​的​效果，​持续​3​回合。​",
+        "desc": "使用能耗为小于等于1的技能时，敌方获得「激怒」技能的效果，持续3回合。",
         "skill_id": 200360,
         "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200360.png"
       },
@@ -86400,7 +86400,7 @@
       "season": null,
       "feature": {
         "name": "霸王餐",
-        "desc": "使用​能​耗​为小于等于1的​技能​时，​敌方​获得​「激怒」​技能​的​效果，​持续​3​回合。​",
+        "desc": "使用能耗为小于等于1的技能时，敌方获得「激怒」技能的效果，持续3回合。",
         "skill_id": 200360,
         "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200360.png"
       },
@@ -87732,7 +87732,7 @@
       "season": null,
       "feature": {
         "name": "定向保护",
-        "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+        "desc": "每受到1次攻击，受击结束后获得对应系别20%攻击减伤（最多80%），受到不同系别攻击后重置。",
         "skill_id": 200364,
         "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200364.png"
       },
@@ -87862,7 +87862,7 @@
       "season": null,
       "feature": {
         "name": "定向保护",
-        "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+        "desc": "每受到1次攻击，受击结束后获得对应系别20%攻击减伤（最多80%），受到不同系别攻击后重置。",
         "skill_id": 200364,
         "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200364.png"
       },
@@ -87992,7 +87992,7 @@
       "season": null,
       "feature": {
         "name": "定向保护",
-        "desc": "每​受​到​1次​攻击，受击结束后​获得​对​应系​别20​%攻击​减伤（最多80%），​受到​不同​系别​攻击​后​重置。",
+        "desc": "每受到1次攻击，受击结束后获得对应系别20%攻击减伤（最多80%），受到不同系别攻击后重置。",
         "skill_id": 200364,
         "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200364.png"
       },
@@ -89720,7 +89720,7 @@
       },
       "feature": {
         "name": "沙滩节拍",
-        "desc": "使用​水系​技​能​后，​下​次​行动草系​技​能​能​耗-​3。",
+        "desc": "使用水系技能后，下次行动草系技能能耗-3。",
         "skill_id": 200333,
         "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200333.png"
       },
@@ -89865,7 +89865,7 @@
       },
       "feature": {
         "name": "沙滩节拍",
-        "desc": "使用​水系​技​能​后，​下​次​行动草系​技​能​能​耗-​3。",
+        "desc": "使用水系技能后，下次行动草系技能能耗-3。",
         "skill_id": 200333,
         "icon": "https://wegame.shallow.ink/api/v1/resources/wiki/assets/skills/200333.png"
       },

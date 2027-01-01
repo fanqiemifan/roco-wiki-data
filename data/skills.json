@@ -2,7 +2,7 @@
   "version": 1,
   "source": "GET /api/v1/games/rocom/wiki/skills",
   "updatetime": "2027-01-01",
-  "generated_at": 1798798788,
+  "generated_at": 1798801591,
   "count": 677,
   "items": [
     {
@@ -14814,7 +14814,7 @@
       "skill_id": 7170400,
       "name": "墓地鬼火",
       "icon": null,
-      "description": "自己获得魔攻+140%，行动时敌方每有1能量，获得的魔攻​-10%。",
+      "description": "自己获得魔攻+140%，行动时敌方每有1能量，获得的魔攻-10%。",
       "cost": "2",
       "power": "0",
       "element_type": "幽",
